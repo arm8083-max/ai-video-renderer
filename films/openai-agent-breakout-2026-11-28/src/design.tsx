@@ -141,10 +141,32 @@ export const SceneTag: React.FC<{chapter: string; at?: number}> = ({chapter, at 
 export const MechanicalBars: React.FC<{at: number; count?: number; color?: string; vertical?: boolean}> = ({at, count = 5, color = C.orange, vertical = false}) => {
   const frame = useCurrentFrame();
   return (
-    <div style={{position: 'absolute', left: 96, right: 96, top: 210, bottom: 180, display: 'flex', flexDirection: vertical ? 'row' : 'column', gap: 14, alignItems: 'stretch', justifyContent: 'center'}}>
+    <div style={{position: 'absolute', inset: 0, pointerEvents: 'none'}}>
       {Array.from({length: count}).map((_, i) => {
         const p = spring({frame: frame - at - i * 5, fps: 30, config: {damping: 220, stiffness: 110}, durationInFrames: 20});
-        return <div key={i} style={{background: i === count - 1 ? color : C.graphite2, border: `1px solid ${i === count - 1 ? color : '#596166'}`, flex: 1, transform: vertical ? `scaleY(${p})` : `scaleX(${p})`, transformOrigin: i % 2 ? 'right' : 'left', opacity: 0.8 + 0.2 * p}} />;
+        const active = i === count - 1;
+        const railColor = active ? color : C.graphite2;
+        const horizontalStyle: React.CSSProperties = {
+          left: 120 + (i % 2) * 170,
+          top: 228 + i * Math.min(96, 520 / Math.max(1, count - 1)),
+          width: 1120 - (i % 3) * 120,
+          height: 26,
+          transform: `scaleX(${p})`,
+          transformOrigin: i % 2 ? 'right' : 'left',
+        };
+        const verticalStyle: React.CSSProperties = {
+          left: 260 + i * (1320 / Math.max(1, count - 1)),
+          top: 164 + (i % 2) * 84,
+          width: 26,
+          height: 620 - (i % 3) * 74,
+          transform: `scaleY(${p})`,
+          transformOrigin: i % 2 ? 'bottom' : 'top',
+        };
+        return (
+          <div key={i} style={{position: 'absolute', ...(vertical ? verticalStyle : horizontalStyle), background: railColor, border: `1px solid ${active ? color : '#697277'}`, opacity: 0.58 + 0.3 * p}}>
+            <div style={{position: 'absolute', right: vertical ? -11 : -34, bottom: vertical ? -34 : -11, width: vertical ? 48 : 58, height: vertical ? 58 : 48, background: active ? color : '#454E52', border: `2px solid ${C.graphite}`}} />
+          </div>
+        );
       })}
     </div>
   );

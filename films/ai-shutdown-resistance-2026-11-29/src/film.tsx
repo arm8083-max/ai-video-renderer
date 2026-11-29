@@ -204,9 +204,11 @@ const SourceScene: React.FC<{scene: SceneSpec; duration: number}> = ({scene, dur
   );
 };
 
-const TerminalScene: React.FC<{scene: SceneSpec}> = ({scene}) => {
+const TerminalScene: React.FC<{scene: SceneSpec; duration: number}> = ({scene, duration}) => {
   const frame = useCurrentFrame();
   const lines = scene.steps ?? [];
+  const revealSpan = Math.max(18, (duration - 70) / Math.max(1, lines.length));
+  const cursorY = interpolate(frame, [0, duration], [18, 92], {...clamp, easing: moveEase});
   return (
     <AbsoluteFill style={{background: C.ink, color: C.paper}}>
       <div style={{position: 'absolute', left: 80, right: 80, top: 66, bottom: 66, border: `1px solid ${C.paper}33`, borderRadius: 28, background: C.coal}}>
@@ -218,18 +220,19 @@ const TerminalScene: React.FC<{scene: SceneSpec}> = ({scene}) => {
           <div style={{fontFamily: 'Sora', fontSize: 18, color: C.amber, letterSpacing: 3}}>{scene.eyebrow}</div>
           <div style={{fontFamily: 'Newsreader', fontWeight: 700, fontSize: 68, marginTop: 20, marginBottom: 42}}>{scene.title}</div>
           {lines.map((line, i) => {
-            const p = enterValue(frame, 30 + i * 18);
+            const p = enterValue(frame, 26 + i * revealSpan);
             return <div key={line} style={{fontFamily: 'Sora', fontSize: 30, marginTop: 18, color: i === lines.length - 1 ? C.red : C.paper, opacity: p, transform: `translateX(${(1 - p) * 32}px)`, borderLeft: `4px solid ${i === lines.length - 1 ? C.red : C.blue}`, paddingLeft: 20}}><span style={{color: C.muted, marginRight: 14}}>$</span>{line}</div>;
           })}
         </div>
-        <div style={{position: 'absolute', bottom: 28, left: 54, width: `${interpolate(frame, [0, 160], [4, 88], clamp)}%`, height: 4, background: C.blue}} />
+        <div style={{position: 'absolute', left: 28, top: `${cursorY}%`, width: 12, height: 3, background: C.red}} />
+        <div style={{position: 'absolute', bottom: 28, left: 54, width: `${interpolate(frame, [0, duration], [4, 88], {...clamp, easing: moveEase})}%`, height: 4, background: C.blue}} />
       </div>
       {(scene.annotations ?? []).map((a, i) => <AnnotationPill key={i} annotation={a} sceneStart={scene.start} localFrame={frame} />)}
     </AbsoluteFill>
   );
 };
 
-const MetricScene: React.FC<{scene: SceneSpec}> = ({scene}) => {
+const MetricScene: React.FC<{scene: SceneSpec; duration: number}> = ({scene, duration}) => {
   const frame = useCurrentFrame();
   const values = scene.values ?? [70, 30];
   const labels = scene.labels ?? [];
@@ -242,13 +245,13 @@ const MetricScene: React.FC<{scene: SceneSpec}> = ({scene}) => {
       <div style={{position: 'absolute', left: 88, right: 88, bottom: 92, height: 430, display: 'flex', alignItems: 'flex-end', gap: 54}}>
         <div style={{width: compactCount ? 1120 : 980, display: 'grid', gridTemplateColumns: `repeat(${compactCount ? 8 : 10}, 1fr)`, gap: compactCount ? 18 : 10, alignContent: 'end'}}>
           {Array.from({length: cellCount}, (_, i) => {
-            const p = enterValue(frame, 22 + Math.min(i, 30));
+            const p = enterValue(frame, 22 + (i / Math.max(1, cellCount - 1)) * Math.max(30, duration - 66));
             const isRed = !compactCount && i >= cellCount - redCount;
             return <div key={i} style={{height: compactCount ? 82 : 28, borderRadius: compactCount ? 18 : 6, background: isRed ? C.red : C.blue, opacity: interpolate(p, [0, 1], [0.08, isRed ? 1 : 0.82]), transform: `scale(${0.5 + p * 0.5}) rotate(${compactCount ? (i % 2 ? 1.2 : -0.8) : 0}deg)`, border: `1px solid ${C.paper}18`}} />;
           })}
         </div>
         <div style={{flex: 1, paddingBottom: 8}}>
-          <div style={{fontFamily: 'Newsreader', fontWeight: 700, fontSize: compactCount ? 150 : 104, color: compactCount ? C.paper : C.red, lineHeight: 0.82}}>{compactCount ? values[0] : values[1]}{compactCount ? '' : '%'}</div>
+          <div style={{fontFamily: 'Newsreader', fontWeight: 700, fontSize: compactCount ? 150 : 104, color: compactCount ? C.paper : C.red, lineHeight: 0.82, transform: `translateY(${interpolate(frame, [0, duration], [14, -10], {...clamp, easing: moveEase})}px)`}}>{compactCount ? values[0] : values[1]}{compactCount ? '' : '%'}</div>
           <div style={{fontFamily: 'Sora', fontSize: 18, fontWeight: 700, letterSpacing: 2.5, color: C.muted, marginTop: 24}}>{compactCount ? labels[0] : labels[1]}</div>
           {!compactCount ? <div style={{fontFamily: 'Sora', fontSize: 16, color: C.blue, marginTop: 12}}>{values[0]}% {labels[0]}</div> : <div style={{fontFamily: 'Sora', fontSize: 16, color: C.amber, marginTop: 12}}>ONE CONTROLLED SETUP</div>}
         </div>
@@ -258,21 +261,23 @@ const MetricScene: React.FC<{scene: SceneSpec}> = ({scene}) => {
   );
 };
 
-const ProcessScene: React.FC<{scene: SceneSpec}> = ({scene}) => {
+const ProcessScene: React.FC<{scene: SceneSpec; duration: number}> = ({scene, duration}) => {
   const frame = useCurrentFrame();
   const steps = scene.steps ?? [];
+  const segment = duration / Math.max(1, steps.length);
   return (
     <AbsoluteFill style={{background: C.paper, color: C.ink}}>
       <Header scene={scene} frame={frame} light />
       <div style={{position: 'absolute', left: 86, right: 86, bottom: 130, display: 'flex', alignItems: 'center', gap: 24}}>
         {steps.map((step, i) => {
-          const p = enterValue(frame, 34 + i * 16);
+          const p = enterValue(frame, 26 + i * Math.max(18, (duration - 74) / Math.max(1, steps.length)));
+          const active = interpolate(frame, [i * segment, (i + 0.35) * segment, (i + 1) * segment], [0.4, 1, 0.62], clamp);
           return <React.Fragment key={step}>
-            <div style={{flex: 1, minHeight: 230, borderRadius: 26, padding: 28, background: i === 1 ? C.coal : '#D9D7CF', color: i === 1 ? C.paper : C.ink, borderTop: `8px solid ${i === 1 ? C.red : C.blue}`, transform: `translateY(${(1 - p) * 42}px)`, opacity: p, display: 'flex', flexDirection: 'column', justifyContent: 'space-between'}}>
+            <div style={{flex: 1, minHeight: 230, borderRadius: 26, padding: 28, background: i === 1 ? C.coal : '#D9D7CF', color: i === 1 ? C.paper : C.ink, borderTop: `8px solid ${i === 1 ? C.red : C.blue}`, transform: `translateY(${(1 - p) * 42 - active * 7}px) scale(${0.985 + active * 0.015})`, opacity: p * active, display: 'flex', flexDirection: 'column', justifyContent: 'space-between'}}>
               <div style={{fontFamily: 'Sora', fontSize: 15, letterSpacing: 3, color: i === 1 ? C.amber : '#626760'}}>0{i + 1}</div>
               <div style={{fontFamily: 'Newsreader', fontWeight: 700, fontSize: 42, lineHeight: 1}}>{step}</div>
             </div>
-            {i < steps.length - 1 ? <div style={{width: 60, height: 4, background: C.amber, transform: `scaleX(${p})`}} /> : null}
+            {i < steps.length - 1 ? <div style={{width: 60, height: 4, background: C.amber, transformOrigin: 'left', transform: `scaleX(${interpolate(frame, [(i + 0.45) * segment, (i + 1) * segment], [0.08, 1], clamp)})`}} /> : null}
           </React.Fragment>;
         })}
       </div>
@@ -281,21 +286,23 @@ const ProcessScene: React.FC<{scene: SceneSpec}> = ({scene}) => {
   );
 };
 
-const CardsScene: React.FC<{scene: SceneSpec}> = ({scene}) => {
+const CardsScene: React.FC<{scene: SceneSpec; duration: number}> = ({scene, duration}) => {
   const frame = useCurrentFrame();
   const labels = scene.labels ?? [];
+  const segment = duration / Math.max(1, labels.length);
   return (
     <AbsoluteFill style={{background: C.coal, color: C.paper}}>
       <Header scene={scene} frame={frame} />
       <div style={{position: 'absolute', left: 86, right: 86, bottom: 82, height: 450, display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', gap: 4}}>
         {labels.map((label, i) => {
-          const p = enterValue(frame, 34 + i * 6);
+          const p = enterValue(frame, 24 + i * Math.max(16, (duration - 70) / Math.max(1, labels.length)));
+          const focus = interpolate(frame, [i * segment, (i + 0.34) * segment, (i + 1) * segment], [0.32, 1, 0.5], clamp);
           const rejected = scene.eyebrow.includes('NO SCI-FI');
           const offset = [0, 120, 38, 190][i % 4];
-          return <div key={label} style={{height: labels.length > 3 ? 94 : 118, marginLeft: offset, transform: `translateX(${(1 - p) * 80}px)`, opacity: p, position: 'relative', display: 'flex', alignItems: 'center', borderBottom: `1px solid ${C.paper}20`}}>
+          return <div key={label} style={{height: labels.length > 3 ? 94 : 118, marginLeft: offset, transform: `translateX(${(1 - p) * 80 + (1 - focus) * 18}px)`, opacity: p * (0.58 + focus * 0.42), position: 'relative', display: 'flex', alignItems: 'center', borderBottom: `1px solid ${C.paper}20`}}>
             <div style={{width: 72, fontFamily: 'Sora', fontSize: 15, color: i === labels.length - 1 ? C.amber : C.blue, letterSpacing: 2}}>0{i + 1}</div>
             <div style={{fontFamily: 'Newsreader', fontSize: labels.length > 3 ? 52 : 64, lineHeight: 0.95, fontWeight: 700, color: i === labels.length - 1 ? C.paper : '#C9CDC8'}}>{label}</div>
-            <div style={{position: 'absolute', left: 70, bottom: -1, width: `${20 + p * (54 + i * 7)}%`, height: i === labels.length - 1 ? 5 : 2, background: i === labels.length - 1 ? C.red : C.blue}} />
+            <div style={{position: 'absolute', left: 70, bottom: -1, width: `${18 + p * focus * (62 + i * 6)}%`, height: i === labels.length - 1 ? 5 : 2, background: i === labels.length - 1 ? C.red : C.blue}} />
             {rejected ? <X size={56} strokeWidth={2.2} style={{position: 'absolute', right: 24 + i * 28, color: C.red, transform: `scale(${p}) rotate(${i * 8 - 8}deg)`}} /> : null}
           </div>;
         })}
@@ -328,10 +335,10 @@ const Scene: React.FC<{scene: SceneSpec; duration: number}> = ({scene, duration}
   let content: React.ReactNode;
   if (scene.kind === 'image') content = <ImageScene scene={scene} duration={duration} />;
   else if (scene.kind === 'source') content = <SourceScene scene={scene} duration={duration} />;
-  else if (scene.kind === 'terminal') content = <TerminalScene scene={scene} />;
-  else if (scene.kind === 'metric') content = <MetricScene scene={scene} />;
-  else if (scene.kind === 'process') content = <ProcessScene scene={scene} />;
-  else if (scene.kind === 'cards') content = <CardsScene scene={scene} />;
+  else if (scene.kind === 'terminal') content = <TerminalScene scene={scene} duration={duration} />;
+  else if (scene.kind === 'metric') content = <MetricScene scene={scene} duration={duration} />;
+  else if (scene.kind === 'process') content = <ProcessScene scene={scene} duration={duration} />;
+  else if (scene.kind === 'cards') content = <CardsScene scene={scene} duration={duration} />;
   else content = <TypeScene scene={scene} duration={duration} />;
   return <AbsoluteFill style={{opacity}}>{content}</AbsoluteFill>;
 };

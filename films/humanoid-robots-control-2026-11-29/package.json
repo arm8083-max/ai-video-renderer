@@ -1,0 +1,23 @@
+{
+  "name": "humanoid-robots-control-film",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-serif": "5.3.0",
+    "@fontsource/roboto-condensed": "5.3.0",
+    "@remotion/cli": "4.0.545",
+    "@remotion/renderer": "4.0.545",
+    "lucide-react": "0.468.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

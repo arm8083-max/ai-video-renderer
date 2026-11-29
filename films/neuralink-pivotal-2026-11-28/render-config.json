@@ -1,0 +1,5 @@
+{
+  "composition": "NeuralinkPivotal",
+  "expected_frames": 3020,
+  "audio_file": "final-audio.m4a"
+}

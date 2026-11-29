@@ -1,0 +1,14 @@
+import React from 'react';
+import {Composition} from 'remotion';
+import {ShutdownResistanceFilm} from './film';
+
+export const Root: React.FC = () => (
+  <Composition
+    id="ShutdownResistance"
+    component={ShutdownResistanceFilm}
+    durationInFrames={12273}
+    fps={30}
+    width={1920}
+    height={1080}
+  />
+);

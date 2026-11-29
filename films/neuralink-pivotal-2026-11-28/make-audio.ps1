@@ -17,7 +17,7 @@ $filter = @"
 [1:a]highpass=f=75,lowpass=f=900,volume=0.16[bed];
 [bed][voice]sidechaincompress=threshold=0.025:ratio=5:attack=18:release=280[ducked];
 [2:a]highpass=f=240,lowpass=f=4000,volume=0.78[sfx];
-[voice][ducked][sfx]amix=inputs=3:duration=longest:normalize=0,alimiter=limit=0.92[out]
+[voice][ducked][sfx]amix=inputs=3:duration=longest:normalize=0,alimiter=limit=0.92,apad=pad_dur=0.10[out]
 "@ -replace "`r?`n", ""
 
 & ffmpeg -hide_banner -y `

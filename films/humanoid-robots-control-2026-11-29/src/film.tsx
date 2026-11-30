@@ -229,9 +229,10 @@ const BigNumberScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) =>
   const reveal = interpolate(local, [0, 22], [0, 1], {...clamp, easing: easeOut});
   const duration = Math.max(1, shot.end_frame - shot.start_frame);
   const bar = interpolate(local, [8, duration - 4], [0, 92], {...clamp, easing: ease});
+  const sceneDrift = interpolate(local, [0, duration], [-18, 20], {...clamp, easing: ease});
   return (
     <FrameShell shot={shot}>
-      <div style={{position: 'absolute', left: SAFE_X, top: 190, width: 1200}}>
+      <div style={{position: 'absolute', left: SAFE_X, top: 190, width: 1200, transform:`translateX(${sceneDrift}px)`}}>
         <div style={{font: '700 180px Roboto Condensed', letterSpacing: -8, color: INK, transform: `translateY(${(1 - reveal) * 44}px)`, opacity: reveal}}>{number}</div>
         <div style={{font: '600 42px IBM Plex Serif', color: MUTED, maxWidth: 950, lineHeight: 1.18}}>{shot.text}</div>
         <div style={{width: 1180, height: 16, background: PANEL_2, marginTop: 58}}>
@@ -380,9 +381,10 @@ const InterlockScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) =>
   const duration = Math.max(1, shot.end_frame - shot.start_frame);
   const gate = interpolate(local, [duration * 0.12, duration * 0.7], [0, 1], {...clamp, easing: easeOut});
   const attempt = interpolate(local, [0, duration], [0, 1], {...clamp, easing: ease});
+  const sceneDrift = interpolate(local, [0, duration], [-18, 20], {...clamp, easing: ease});
   return (
     <FrameShell shot={shot}>
-      <div style={{position: 'absolute', left: SAFE_X, right: SAFE_X, top: 260, display: 'grid', gridTemplateColumns: '420px 1fr 420px', alignItems: 'center', gap: 40}}>
+      <div style={{position: 'absolute', left: SAFE_X, right: SAFE_X, top: 260, display: 'grid', gridTemplateColumns: '420px 1fr 420px', alignItems: 'center', gap: 40, transform:`translateX(${sceneDrift}px)`}}>
         <div style={{height: 300, background: PANEL, border: '1px solid #3a424b', borderRadius: 10, padding: 44}}><Bot size={70} color={INK}/><div style={{font: '700 50px Roboto Condensed', marginTop: 56}}>LANGUAGE MODEL</div></div>
         <div style={{height: 300, position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
           <div style={{position: 'absolute', left: 0, right: 0, height: 22, background: PANEL_2}}><div style={{width: `${attempt*100}%`, height: '100%', background: RED}} /></div>
@@ -427,7 +429,8 @@ const MapPinScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
 };
 
 const GenericGraphic: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
-  if (shot.paragraph === 11) return <BenchmarkScene shot={shot} local={local}/>;
+  if (shot.paragraph === 11 && /percent|light bulb|trash bag|zip lock|dustpan|figures|reported/i.test(shot.text)) return <BenchmarkScene shot={shot} local={local}/>;
+  if (shot.paragraph === 11) return <QuestionScene shot={shot} local={local}/>;
   if (shot.paragraph === 2 && ['VLAFlow', 'CommandPath', 'SplitCompare', 'PromptTurn'].includes(shot.component)) return <PromptTurnScene shot={shot} local={local}/>;
   if (shot.component === 'BigNumber') return <BigNumberScene shot={shot} local={local}/>;
   if ((shot.component === 'VLAFlow' || shot.component === 'CommandPath') && shot.paragraph <= 13) return <VLAFlowScene shot={shot} local={local}/>;

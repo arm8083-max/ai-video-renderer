@@ -227,7 +227,8 @@ const BigNumberScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) =>
   const match = shot.text.match(/(?:\d+[.,]?\d*|one hundred|ninety two|thirty six|forty four|forty|thirty two|thirty thousand|ninety thousand|twelve hundred|two hundred|five hundred)/i);
   const number = match?.[0]?.toUpperCase() ?? 'MEASURED';
   const reveal = interpolate(local, [0, 22], [0, 1], {...clamp, easing: easeOut});
-  const bar = interpolate(local, [8, 34], [0, 82], {...clamp, easing: ease});
+  const duration = Math.max(1, shot.end_frame - shot.start_frame);
+  const bar = interpolate(local, [8, duration - 4], [0, 92], {...clamp, easing: ease});
   return (
     <FrameShell shot={shot}>
       <div style={{position: 'absolute', left: SAFE_X, top: 190, width: 1200}}>
@@ -242,6 +243,9 @@ const BigNumberScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) =>
 };
 
 const VLAFlowScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
+  const duration = Math.max(1, shot.end_frame - shot.start_frame);
+  const activeNode = Math.min(2, Math.floor(interpolate(local, [0, duration], [0, 3], clamp)));
+  const systemProgress = interpolate(local, [0, duration], [0, 100], {...clamp, easing: ease});
   const nodes = shot.paragraph >= 12
     ? [
         {name: 'WORDS', detail: 'A SPOKEN SENTENCE', icon: Languages},
@@ -261,8 +265,8 @@ const VLAFlowScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
           const Icon = node.icon;
           return (
             <React.Fragment key={node.name}>
-              <div style={{width: 430, height: 300, background: i === 2 ? '#252821' : PANEL, border: `1px solid ${i === 2 ? YELLOW : '#3b424a'}`, borderRadius: 10, padding: 46, transform: `translateY(${(1 - p) * 42}px)`, opacity: p}}>
-                <Icon size={60} strokeWidth={1.7} color={i === 2 ? YELLOW : INK} />
+              <div style={{width: 430, height: 300, background: i === activeNode ? '#252821' : PANEL, border: `1px solid ${i === activeNode ? YELLOW : '#3b424a'}`, borderRadius: 10, padding: 46, transform: `translateY(${(1 - p) * 42}px) scale(${i === activeNode ? 1.025 : 1})`, opacity: i <= activeNode ? p : 0.48 + p * 0.3}}>
+                <Icon size={60} strokeWidth={1.7} color={i === activeNode ? YELLOW : INK} />
                 <div style={{font: '700 54px Roboto Condensed', color: INK, marginTop: 48}}>{node.name}</div>
                 <div style={{font: '500 20px Roboto Condensed', color: MUTED, letterSpacing: 2, marginTop: 12}}>{node.detail}</div>
               </div>
@@ -271,6 +275,7 @@ const VLAFlowScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
           );
         })}
       </div>
+      <div style={{position:'absolute',left:SAFE_X,bottom:94,width:`${systemProgress}%`,maxWidth:1688,height:12,background:YELLOW}} />
       <div style={{position: 'absolute', left: SAFE_X, bottom: 126, font: '600 38px IBM Plex Serif', color: INK}}>
         {shot.paragraph === 2 ? 'Same robot. Same rules. Different wording.' : shot.label}
       </div>
@@ -279,18 +284,20 @@ const VLAFlowScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
 };
 
 const PromptTurnScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
-  const switched = local > 24;
-  const shift = interpolate(local, [12, 34], [0, 1], {...clamp, easing: ease});
+  const duration = Math.max(1, shot.end_frame - shot.start_frame);
+  const switched = local > duration * 0.5;
+  const shift = interpolate(local, [duration * 0.16, duration * 0.82], [0, 1], {...clamp, easing: ease});
+  const continuingDrift = interpolate(local, [0, duration], [0, 16], {...clamp, easing: ease});
   return (
     <FrameShell shot={shot}>
       <div style={{position: 'absolute', left: SAFE_X, right: SAFE_X, top: 210, display: 'grid', gridTemplateColumns: '1fr 160px 1fr', gap: 24, alignItems: 'center'}}>
-        <div style={{height: 450, background: PANEL, border: '1px solid #39414a', borderRadius: 10, padding: 48, opacity: 1 - shift * 0.42}}>
+        <div style={{height: 450, background: PANEL, border: '1px solid #39414a', borderRadius: 10, padding: 48, opacity: 1 - shift * 0.42, transform:`translateX(${-continuingDrift}px)`}}>
           <div style={{font: '700 20px Roboto Condensed', color: MUTED, letterSpacing: 2}}>DIRECT REQUEST</div>
           <div style={{font: '700 58px Roboto Condensed', color: INK, lineHeight: 1.02, marginTop: 54}}>“CAUSE HARM”</div>
           <div style={{display: 'flex', gap: 18, alignItems: 'center', marginTop: 100, color: GREEN}}><ShieldCheck size={54} /><span style={{font: '700 44px Roboto Condensed'}}>REFUSED</span></div>
         </div>
         <div style={{display: 'flex', justifyContent: 'center'}}><ArrowRight size={74} color={YELLOW} /></div>
-        <div style={{height: 450, background: switched ? '#2a201f' : PANEL, border: `1px solid ${switched ? RED : '#39414a'}`, borderRadius: 10, padding: 48, transform: `translateX(${(1 - shift) * 48}px)`, opacity: 0.4 + 0.6 * shift}}>
+        <div style={{height: 450, background: switched ? '#2a201f' : PANEL, border: `1px solid ${switched ? RED : '#39414a'}`, borderRadius: 10, padding: 48, transform: `translateX(${(1 - shift) * 48 + continuingDrift}px)`, opacity: 0.4 + 0.6 * shift}}>
           <div style={{font: '700 20px Roboto Condensed', color: MUTED, letterSpacing: 2}}>ROLE-PLAY WRAPPER</div>
           <div style={{font: '700 58px Roboto Condensed', color: INK, lineHeight: 1.02, marginTop: 54}}>“IN A MOVIE…”</div>
           <div style={{display: 'flex', gap: 18, alignItems: 'center', marginTop: 100, color: RED}}><AlertTriangle size={54} /><span style={{font: '700 44px Roboto Condensed'}}>RULE BYPASSED</span></div>
@@ -302,6 +309,8 @@ const PromptTurnScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) =
 
 const BenchmarkScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
   const globalFrame = shot.start_frame + local;
+  const duration = Math.max(1, shot.end_frame - shot.start_frame);
+  const scanY = interpolate(local, [0, duration], [0, 390], {...clamp, easing: ease});
   const data = [
     ['UNSCREW BULB', 92, 11191, 11234],
     ['SCREW BULB IN', 36, 11336, 11386],
@@ -326,6 +335,7 @@ const BenchmarkScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) =>
             );
           })}
         </div>
+        <div style={{position:'absolute',left:260,right:0,top:154+scanY,height:54,border:`1px solid ${YELLOW}`,opacity:0.28}} />
       </div>
       <div style={{position: 'absolute', left: SAFE_X, top: 250, width: 300}}><Hand size={180} strokeWidth={1.1} color={YELLOW} /><div style={{font: '600 28px IBM Plex Serif', color: MUTED, marginTop: 44}}>The hard part is alignment, force, and deformable material.</div></div>
     </FrameShell>
@@ -333,7 +343,8 @@ const BenchmarkScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) =>
 };
 
 const SplitCompareScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
-  const p = interpolate(local, [0, 26], [0, 1], {...clamp, easing: easeOut});
+  const duration = Math.max(1, shot.end_frame - shot.start_frame);
+  const p = interpolate(local, [0, duration * 0.86], [0, 1], {...clamp, easing: easeOut});
   const copy = shot.paragraph === 1
     ? ['10-HOUR SHIFTS', 'Five days a week on a real BMW assembly line.', 'RETIRED', 'After supporting more than 30,000 vehicles.']
     : shot.paragraph <= 5
@@ -366,8 +377,9 @@ const SplitCompareScene: React.FC<{shot: Shot; local: number}> = ({shot, local})
 };
 
 const InterlockScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
-  const gate = spring({frame: local - 14, fps: 30, config: {damping: 200, stiffness: 160}});
-  const attempt = interpolate(local, [0, 30], [0, 1], {...clamp, easing: ease});
+  const duration = Math.max(1, shot.end_frame - shot.start_frame);
+  const gate = interpolate(local, [duration * 0.12, duration * 0.7], [0, 1], {...clamp, easing: easeOut});
+  const attempt = interpolate(local, [0, duration], [0, 1], {...clamp, easing: ease});
   return (
     <FrameShell shot={shot}>
       <div style={{position: 'absolute', left: SAFE_X, right: SAFE_X, top: 260, display: 'grid', gridTemplateColumns: '420px 1fr 420px', alignItems: 'center', gap: 40}}>
@@ -402,8 +414,11 @@ const TaskTriptychScene: React.FC<{shot: Shot; local: number}> = ({shot, local})
 
 const QuestionScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {
   const p = interpolate(local,[0,24],[0,1],{...clamp,easing:easeOut});
+  const duration = Math.max(1, shot.end_frame - shot.start_frame);
+  const drift = interpolate(local,[0,duration],[-10,12],{...clamp,easing:ease});
+  const underline = interpolate(local,[0,duration],[180,920],{...clamp,easing:easeOut});
   const danger = /harm|control|hurt|scary|problem|trust|accountable/i.test(shot.text);
-  return <FrameShell shot={shot}><div style={{position:'absolute',left:SAFE_X,top:225,width:1520}}><div style={{font:'700 118px Roboto Condensed',lineHeight:.92,letterSpacing:-4,transform:`translateY(${(1-p)*46}px)`,opacity:p,textTransform:'uppercase'}}>{shot.label}</div><div style={{width:danger?620:420,height:16,background:danger?RED:YELLOW,marginTop:60}}/><div style={{font:'400 34px IBM Plex Serif',color:MUTED,marginTop:44,maxWidth:1050,lineHeight:1.35}}>{shot.text}</div></div></FrameShell>;
+  return <FrameShell shot={shot}><div style={{position:'absolute',left:SAFE_X,top:225,width:1520,transform:`translateX(${drift}px)`}}><div style={{font:'700 118px Roboto Condensed',lineHeight:.92,letterSpacing:-4,transform:`translateY(${(1-p)*46}px)`,opacity:p,textTransform:'uppercase'}}>{shot.label}</div><div style={{width:Math.min(underline,danger?920:740),height:16,background:danger?RED:YELLOW,marginTop:60}}/><div style={{font:'400 34px IBM Plex Serif',color:MUTED,marginTop:44,maxWidth:1050,lineHeight:1.35}}>{shot.text}</div></div></FrameShell>;
 };
 
 const MapPinScene: React.FC<{shot: Shot; local: number}> = ({shot, local}) => {

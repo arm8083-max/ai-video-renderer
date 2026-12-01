@@ -120,8 +120,8 @@ jobs:
             "out/part-${PART}.mp4" \
             --frames="${START_FRAME}-${END_FRAME}" \
             --codec=h264 \
-            --crf=18 \
-            --x264-preset=veryfast \
+            --crf=14 \
+            --x264-preset=slow \
             --concurrency=4 \
             --muted \
             --log=verbose

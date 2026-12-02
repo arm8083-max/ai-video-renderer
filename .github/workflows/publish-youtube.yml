@@ -35,6 +35,26 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Verify final master
+        run: |
+          set -euo pipefail
+          video="$(find delivery -type f -name '*.mp4' -print -quit)"
+          test -n "${video}"
+          python scripts/verify_master.py \
+            --video "${video}" \
+            --report "delivery/master-qa.json" \
+            --frames-dir "delivery/qa-frames"
+
+      - name: Upload master QA
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.film }}-master-qa
+          path: |
+            delivery/master-qa.json
+            delivery/qa-frames/
+          if-no-files-found: error
+          retention-days: 7
+
       - name: Install YouTube client dependencies
         run: python -m pip install --disable-pip-version-check google-auth==2.41.1 requests==2.32.5
 

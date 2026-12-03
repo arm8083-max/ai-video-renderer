@@ -48,7 +48,8 @@ jobs:
           python scripts/verify_master.py \
             --video "${video}" \
             --report "delivery/master-qa.json" \
-            --frames-dir "delivery/qa-frames"
+            --frames-dir "delivery/qa-frames" \
+            --expected-duration "$(jq -r '.expected_frames / 30' "films/${{ inputs.film }}/render-config.json")"
 
       - name: Upload master QA
         uses: actions/upload-artifact@v4

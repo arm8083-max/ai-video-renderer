@@ -16,6 +16,7 @@ def main() -> None:
     parser.add_argument("--video", type=Path, required=True)
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--frames-dir", type=Path, required=True)
+    parser.add_argument("--expected-duration", type=float, required=True)
     args = parser.parse_args()
 
     probe = run(
@@ -116,7 +117,7 @@ def main() -> None:
         "full_decode_clean": decode.returncode == 0 and not decode.stderr.strip(),
         "resolution_1920x1080": (video_stream.get("width"), video_stream.get("height")) == (1920, 1080),
         "frame_rate_30": abs(fps - 30.0) < 0.001,
-        "duration_expected": 808.0 <= duration <= 810.0,
+        "duration_expected": abs(duration - args.expected_duration) <= 0.5,
         "h264_video": video_stream.get("codec_name") == "h264",
         "aac_audio": audio_stream.get("codec_name") == "aac",
         "integrated_loudness_near_minus_14": -15.5 <= integrated <= -12.5,

@@ -1,0 +1,3971 @@
+{
+  "fps": 30,
+  "duration_sec": 839.83,
+  "design": {
+    "palette": "saffron",
+    "type_pair": "instrument",
+    "texture": "metal",
+    "texture_secondary": "film",
+    "signature": "physical accelerator handoff across institutions",
+    "ink_share": 0.64
+  },
+  "scenes": [
+    {
+      "id": "S001",
+      "kind": "explainer",
+      "file": "src/scenes/S001.tsx",
+      "start": 5.14,
+      "end": 15.26,
+      "type": "timeline",
+      "explains": "After this scene the viewer understands: back his company's stock jumped more than thirty percent adding nearly a trillion",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-01-executive-badge-handoff",
+        "entry": "entry-01",
+        "camera": "camera-route-01",
+        "main_motion": "motion-logic-01",
+        "metaphor": "executive-badge-handoff"
+      },
+      "beats": [
+        {
+          "t": 5.14,
+          "word_idx": 16,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 6.84,
+          "word_idx": 20,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 8.27,
+          "word_idx": 24,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 10.08,
+          "word_idx": 28,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 11.6,
+          "word_idx": 32,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 13.72,
+          "word_idx": 36,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 14.88,
+          "word_idx": 41,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S002",
+      "kind": "explainer",
+      "file": "src/scenes/S002.tsx",
+      "start": 38.1,
+      "end": 48.2,
+      "type": "comparison",
+      "explains": "After this scene the viewer understands: with me because I will give you that number before this video ends",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-02-eleven-day-spring",
+        "entry": "entry-02",
+        "camera": "camera-route-02",
+        "main_motion": "motion-logic-02",
+        "metaphor": "eleven-day-spring"
+      },
+      "beats": [
+        {
+          "t": 38.1,
+          "word_idx": 101,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 39.68,
+          "word_idx": 108,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 41.38,
+          "word_idx": 115,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 43.36,
+          "word_idx": 122,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 44.74,
+          "word_idx": 126,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 46.4,
+          "word_idx": 127,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 47.52,
+          "word_idx": 134,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S003",
+      "kind": "explainer",
+      "file": "src/scenes/S003.tsx",
+      "start": 70.7,
+      "end": 80.86,
+      "type": "flow",
+      "explains": "After this scene the viewer understands: Denny's First who we are talking about Jensen Huang is the co founder",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-03-boardroom-axis",
+        "entry": "entry-03",
+        "camera": "camera-route-03",
+        "main_motion": "motion-logic-03",
+        "metaphor": "boardroom-axis"
+      },
+      "beats": [
+        {
+          "t": 70.7,
+          "word_idx": 201,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 72.08,
+          "word_idx": 202,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 74.44,
+          "word_idx": 208,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 75.58,
+          "word_idx": 213,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 77.6,
+          "word_idx": 218,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 79.02,
+          "word_idx": 223,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 80.6,
+          "word_idx": 228,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S004",
+      "kind": "explainer",
+      "file": "src/scenes/S004.tsx",
+      "start": 103.26,
+      "end": 113.24,
+      "type": "structure",
+      "explains": "After this scene the viewer understands: called Megaspeed over whether it was helping Chinese firms get around American chip",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-04-relationship-clock",
+        "entry": "entry-04",
+        "camera": "camera-route-04",
+        "main_motion": "motion-logic-04",
+        "metaphor": "relationship-clock"
+      },
+      "beats": [
+        {
+          "t": 103.26,
+          "word_idx": 298,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 105.2,
+          "word_idx": 302,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 107.14,
+          "word_idx": 309,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 109.52,
+          "word_idx": 313,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 111.14,
+          "word_idx": 321,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 112.04,
+          "word_idx": 325,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S005",
+      "kind": "explainer",
+      "file": "src/scenes/S005.tsx",
+      "start": 130.74,
+      "end": 140.34,
+      "type": "uncertainty",
+      "explains": "After this scene the viewer understands: October twenty ninth twenty twenty six The Times reported citing people briefed on",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-05-allegation-balance",
+        "entry": "entry-05",
+        "camera": "camera-route-05",
+        "main_motion": "motion-logic-05",
+        "metaphor": "allegation-balance"
+      },
+      "beats": [
+        {
+          "t": 130.74,
+          "word_idx": 372,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 132.512,
+          "word_idx": 377,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 134.66,
+          "word_idx": 381,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 136.36,
+          "word_idx": 386,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 138.36,
+          "word_idx": 391,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 139.98,
+          "word_idx": 396,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S006",
+      "kind": "explainer",
+      "file": "src/scenes/S006.tsx",
+      "start": 145.8,
+      "end": 155.9,
+      "type": "scale",
+      "explains": "After this scene the viewer understands: Huang whose identity was uncovered through a standard process called unmasking The Times",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-06-denial-split-screen",
+        "entry": "entry-06",
+        "camera": "camera-route-06",
+        "main_motion": "motion-logic-06",
+        "metaphor": "denial-split-screen"
+      },
+      "beats": [
+        {
+          "t": 145.8,
+          "word_idx": 411,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 147.52,
+          "word_idx": 415,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 149.2,
+          "word_idx": 420,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 151.16,
+          "word_idx": 422,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 152.28,
+          "word_idx": 425,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 154.14,
+          "word_idx": 433,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 154.92,
+          "word_idx": 436,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S007",
+      "kind": "explainer",
+      "file": "src/scenes/S007.tsx",
+      "start": 178.5,
+      "end": 188.36,
+      "type": "cause-effect",
+      "explains": "After this scene the viewer understands: of China's Ministry of State Security from the spring of twenty twenty five",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-07-source-provenance-ribbon",
+        "entry": "entry-07",
+        "camera": "camera-route-07",
+        "main_motion": "motion-logic-07",
+        "metaphor": "source-provenance-ribbon"
+      },
+      "beats": [
+        {
+          "t": 178.5,
+          "word_idx": 508,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 180.46,
+          "word_idx": 514,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 182.36,
+          "word_idx": 522,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 184.72,
+          "word_idx": 528,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 186.18,
+          "word_idx": 535,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 188.1,
+          "word_idx": 542,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S008",
+      "kind": "explainer",
+      "file": "src/scenes/S008.tsx",
+      "start": 211.26,
+      "end": 221.24,
+      "type": "timeline",
+      "explains": "After this scene the viewer understands: over significant intelligence while also saying new information could change that picture China's",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-08-resignation-drop",
+        "entry": "entry-08",
+        "camera": "camera-route-08",
+        "main_motion": "motion-logic-08",
+        "metaphor": "resignation-drop"
+      },
+      "beats": [
+        {
+          "t": 211.26,
+          "word_idx": 608,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 213.24,
+          "word_idx": 611,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 215.2,
+          "word_idx": 618,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 217.1,
+          "word_idx": 621,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 219.28,
+          "word_idx": 627,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 220.94,
+          "word_idx": 634,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S009",
+      "kind": "explainer",
+      "file": "src/scenes/S009.tsx",
+      "start": 242.98,
+      "end": 253.1,
+      "type": "comparison",
+      "explains": "After this scene the viewer understands: spy the word suspected is doing an enormous amount of heavy lifting Remember",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-09-plaque-return-loop",
+        "entry": "entry-09",
+        "camera": "camera-route-09",
+        "main_motion": "motion-logic-09",
+        "metaphor": "plaque-return-loop"
+      },
+      "beats": [
+        {
+          "t": 242.98,
+          "word_idx": 690,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 244.44,
+          "word_idx": 693,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 246.1,
+          "word_idx": 697,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 248.18,
+          "word_idx": 702,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 249.54,
+          "word_idx": 706,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 251.2,
+          "word_idx": 710,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 252.8,
+          "word_idx": 713,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S010",
+      "kind": "explainer",
+      "file": "src/scenes/S010.tsx",
+      "start": 275.8,
+      "end": 285.82,
+      "type": "flow",
+      "explains": "After this scene the viewer understands: board chair himself said Huang was out because of his personal conduct and",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-10-stock-value-counterweight",
+        "entry": "entry-10",
+        "camera": "camera-route-10",
+        "main_motion": "motion-logic-10",
+        "metaphor": "stock-value-counterweight"
+      },
+      "beats": [
+        {
+          "t": 275.8,
+          "word_idx": 770,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 277.38,
+          "word_idx": 776,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 279.18,
+          "word_idx": 782,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 281.06,
+          "word_idx": 786,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 282.16,
+          "word_idx": 791,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 283.76,
+          "word_idx": 795,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 285.66,
+          "word_idx": 801,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S011",
+      "kind": "explainer",
+      "file": "src/scenes/S011.tsx",
+      "start": 308.3,
+      "end": 318.28,
+      "type": "structure",
+      "explains": "After this scene the viewer understands: billionaire scandal like a pancake chain doing public relations But then the comeback",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-11-white-house-pressure-lever",
+        "entry": "entry-11",
+        "camera": "camera-route-11",
+        "main_motion": "motion-logic-11",
+        "metaphor": "white-house-pressure-lever"
+      },
+      "beats": [
+        {
+          "t": 308.3,
+          "word_idx": 867,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 310.22,
+          "word_idx": 873,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 312.08,
+          "word_idx": 877,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 314.08,
+          "word_idx": 880,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 316.22,
+          "word_idx": 886,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 317.92,
+          "word_idx": 893,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S012",
+      "kind": "explainer",
+      "file": "src/scenes/S012.tsx",
+      "start": 335.24,
+      "end": 345.38,
+      "type": "uncertainty",
+      "explains": "After this scene the viewer understands: bring him back saying it was satisfied with his candor and that it",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-12-board-vote-orbit",
+        "entry": "entry-12",
+        "camera": "camera-route-12",
+        "main_motion": "motion-logic-12",
+        "metaphor": "board-vote-orbit"
+      },
+      "beats": [
+        {
+          "t": 335.24,
+          "word_idx": 943,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 336.98,
+          "word_idx": 950,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 338.62,
+          "word_idx": 955,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 340.1,
+          "word_idx": 960,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 341.68,
+          "word_idx": 966,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 343.38,
+          "word_idx": 971,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 344.98,
+          "word_idx": 976,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S013",
+      "kind": "explainer",
+      "file": "src/scenes/S013.tsx",
+      "start": 350.62,
+      "end": 360.5,
+      "type": "scale",
+      "explains": "After this scene the viewer understands: convinced them and Semafor reported he even joined a board meeting by phone",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-13-chip-custody-chain",
+        "entry": "entry-13",
+        "camera": "camera-route-13",
+        "main_motion": "motion-logic-13",
+        "metaphor": "chip-custody-chain"
+      },
+      "beats": [
+        {
+          "t": 350.62,
+          "word_idx": 991,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 352.74,
+          "word_idx": 996,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 354.32,
+          "word_idx": 1003,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 356.4,
+          "word_idx": 1007,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 358.24,
+          "word_idx": 1016,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 360.26,
+          "word_idx": 1021,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S014",
+      "kind": "explainer",
+      "file": "src/scenes/S014.tsx",
+      "start": 382.28,
+      "end": 392.64,
+      "type": "cause-effect",
+      "explains": "After this scene the viewer understands: image the head of the company building the brains of the future standing",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-14-export-gate",
+        "entry": "entry-14",
+        "camera": "camera-route-14",
+        "main_motion": "motion-logic-14",
+        "metaphor": "export-gate"
+      },
+      "beats": [
+        {
+          "t": 382.28,
+          "word_idx": 1096,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 383.88,
+          "word_idx": 1102,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 385.56,
+          "word_idx": 1108,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 387.22,
+          "word_idx": 1115,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 389.14,
+          "word_idx": 1121,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 390.7,
+          "word_idx": 1123,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 391.74,
+          "word_idx": 1129,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S015",
+      "kind": "explainer",
+      "file": "src/scenes/S015.tsx",
+      "start": 415.24,
+      "end": 425.26,
+      "type": "timeline",
+      "explains": "After this scene the viewer understands: subject of any investigation Critics point to reporting that Trump had been briefed",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-15-customer-route-map",
+        "entry": "entry-15",
+        "camera": "camera-route-15",
+        "main_motion": "motion-logic-15",
+        "metaphor": "customer-route-map"
+      },
+      "beats": [
+        {
+          "t": 415.24,
+          "word_idx": 1209,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 417.44,
+          "word_idx": 1213,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 418.42,
+          "word_idx": 1216,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 420.36,
+          "word_idx": 1222,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 421.56,
+          "word_idx": 1226,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 423.08,
+          "word_idx": 1230,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 425.14,
+          "word_idx": 1236,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S016",
+      "kind": "explainer",
+      "file": "src/scenes/S016.tsx",
+      "start": 447.08,
+      "end": 457.0,
+      "type": "comparison",
+      "explains": "After this scene the viewer understands: reckless Meanwhile supporters including a long list of tech executives and investors argued",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-16-compliance-sieve",
+        "entry": "entry-16",
+        "camera": "camera-route-16",
+        "main_motion": "motion-logic-16",
+        "metaphor": "compliance-sieve"
+      },
+      "beats": [
+        {
+          "t": 447.08,
+          "word_idx": 1290,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 448.66,
+          "word_idx": 1292,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 450.88,
+          "word_idx": 1298,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 452.78,
+          "word_idx": 1302,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 454.98,
+          "word_idx": 1309,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 456.82,
+          "word_idx": 1316,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S017",
+      "kind": "explainer",
+      "file": "src/scenes/S017.tsx",
+      "start": 479.52,
+      "end": 489.52,
+      "type": "flow",
+      "explains": "After this scene the viewer understands: So let us follow the chips This is the part that should make",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-17-twelve-hour-clock",
+        "entry": "entry-17",
+        "camera": "camera-route-17",
+        "main_motion": "motion-logic-17",
+        "metaphor": "twelve-hour-clock"
+      },
+      "beats": [
+        {
+          "t": 479.52,
+          "word_idx": 1383,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 481.76,
+          "word_idx": 1389,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 483.46,
+          "word_idx": 1398,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 485.38,
+          "word_idx": 1401,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 487.367,
+          "word_idx": 1408,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 489.36,
+          "word_idx": 1414,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S018",
+      "kind": "explainer",
+      "file": "src/scenes/S018.tsx",
+      "start": 511.38,
+      "end": 521.4,
+      "type": "structure",
+      "explains": "After this scene the viewer understands: including more than eight hundred million dollars of export controlled technology mostly through",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-18-memory-blank-ledger",
+        "entry": "entry-18",
+        "camera": "camera-route-18",
+        "main_motion": "motion-logic-18",
+        "metaphor": "memory-blank-ledger"
+      },
+      "beats": [
+        {
+          "t": 511.38,
+          "word_idx": 1477,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 513.14,
+          "word_idx": 1482,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 514.58,
+          "word_idx": 1486,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 516.18,
+          "word_idx": 1488,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 517.6,
+          "word_idx": 1493,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 519.44,
+          "word_idx": 1497,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 521.1,
+          "word_idx": 1504,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S019",
+      "kind": "explainer",
+      "file": "src/scenes/S019.tsx",
+      "start": 538.0,
+      "end": 548.1,
+      "type": "uncertainty",
+      "explains": "After this scene the viewer understands: scheme and Nvidia has reportedly been subpoenaed as a witness in the Justice",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-19-four-billion-scale",
+        "entry": "entry-19",
+        "camera": "camera-route-19",
+        "main_motion": "motion-logic-19",
+        "metaphor": "four-billion-scale"
+      },
+      "beats": [
+        {
+          "t": 538.0,
+          "word_idx": 1550,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 539.66,
+          "word_idx": 1553,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 541.38,
+          "word_idx": 1558,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 542.96,
+          "word_idx": 1564,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 544.54,
+          "word_idx": 1568,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 546.18,
+          "word_idx": 1574,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 547.5,
+          "word_idx": 1576,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S020",
+      "kind": "explainer",
+      "file": "src/scenes/S020.tsx",
+      "start": 553.48,
+      "end": 563.08,
+      "type": "scale",
+      "explains": "After this scene the viewer understands: into the company's disclosures in what the Times described as an early stage",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-20-committee-question-funnel",
+        "entry": "entry-20",
+        "camera": "camera-route-20",
+        "main_motion": "motion-logic-20",
+        "metaphor": "committee-question-funnel"
+      },
+      "beats": [
+        {
+          "t": 553.48,
+          "word_idx": 1594,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 555.42,
+          "word_idx": 1599,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 557.42,
+          "word_idx": 1606,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 559.24,
+          "word_idx": 1609,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 560.9,
+          "word_idx": 1615,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 562.66,
+          "word_idx": 1621,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S021",
+      "kind": "explainer",
+      "file": "src/scenes/S021.tsx",
+      "start": 585.24,
+      "end": 595.24,
+      "type": "cause-effect",
+      "explains": "After this scene the viewer understands: smuggling had occurred and did not deny it Lawmakers from both parties said",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-21-fact-versus-inference",
+        "entry": "entry-21",
+        "camera": "camera-route-21",
+        "main_motion": "motion-logic-21",
+        "metaphor": "fact-versus-inference"
+      },
+      "beats": [
+        {
+          "t": 585.24,
+          "word_idx": 1685,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 587.22,
+          "word_idx": 1691,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 589.14,
+          "word_idx": 1695,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 591.16,
+          "word_idx": 1704,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 593.16,
+          "word_idx": 1711,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 594.94,
+          "word_idx": 1715,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S022",
+      "kind": "explainer",
+      "file": "src/scenes/S022.tsx",
+      "start": 618.18,
+      "end": 628.2,
+      "type": "timeline",
+      "explains": "After this scene the viewer understands: briefing from the American government And the number According to a readout from",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-22-hardware-power-pyramid",
+        "entry": "entry-22",
+        "camera": "camera-route-22",
+        "main_motion": "motion-logic-22",
+        "metaphor": "hardware-power-pyramid"
+      },
+      "beats": [
+        {
+          "t": 618.18,
+          "word_idx": 1782,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 620.08,
+          "word_idx": 1787,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 621.4,
+          "word_idx": 1790,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 623.12,
+          "word_idx": 1796,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 624.94,
+          "word_idx": 1800,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 626.42,
+          "word_idx": 1805,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 627.94,
+          "word_idx": 1809,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S023",
+      "kind": "explainer",
+      "file": "src/scenes/S023.tsx",
+      "start": 645.38,
+      "end": 655.18,
+      "type": "comparison",
+      "explains": "After this scene the viewer understands: figure from the New York Times more than four billion dollars in chips",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-23-accountability-handoff",
+        "entry": "entry-23",
+        "camera": "camera-route-23",
+        "main_motion": "motion-logic-23",
+        "metaphor": "accountability-handoff"
+      },
+      "beats": [
+        {
+          "t": 645.38,
+          "word_idx": 1856,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 647.3,
+          "word_idx": 1864,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 648.78,
+          "word_idx": 1868,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 651.16,
+          "word_idx": 1873,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 653.04,
+          "word_idx": 1880,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 654.96,
+          "word_idx": 1886,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "kind": "explainer",
+      "file": "src/scenes/S024.tsx",
+      "start": 672.22,
+      "end": 682.24,
+      "type": "flow",
+      "explains": "After this scene the viewer understands: ambulances To be fair memory is a real thing and lawmakers do not",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-24-policy-speedometer",
+        "entry": "entry-24",
+        "camera": "camera-route-24",
+        "main_motion": "motion-logic-24",
+        "metaphor": "policy-speedometer"
+      },
+      "beats": [
+        {
+          "t": 672.22,
+          "word_idx": 1939,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 673.94,
+          "word_idx": 1941,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 675.64,
+          "word_idx": 1945,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 677.1,
+          "word_idx": 1949,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 678.78,
+          "word_idx": 1956,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 680.1,
+          "word_idx": 1962,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 682.02,
+          "word_idx": 1966,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S025",
+      "kind": "explainer",
+      "file": "src/scenes/S025.tsx",
+      "start": 699.56,
+      "end": 709.62,
+      "type": "structure",
+      "explains": "After this scene the viewer understands: that America should sell more chips abroad saying restrictions only help Chinese rivals",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-25-personal-cost-fork",
+        "entry": "entry-25",
+        "camera": "camera-route-25",
+        "main_motion": "motion-logic-25",
+        "metaphor": "personal-cost-fork"
+      },
+      "beats": [
+        {
+          "t": 699.56,
+          "word_idx": 2018,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 701.32,
+          "word_idx": 2023,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 702.84,
+          "word_idx": 2026,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 704.68,
+          "word_idx": 2031,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 706.02,
+          "word_idx": 2033,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 707.82,
+          "word_idx": 2039,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 709.38,
+          "word_idx": 2043,
+          "element": "semantic-event-7",
+          "action": "focus"
+        }
+      ]
+    },
+    {
+      "id": "S026",
+      "kind": "explainer",
+      "file": "src/scenes/S026.tsx",
+      "start": 721.7,
+      "end": 731.5,
+      "type": "uncertainty",
+      "explains": "After this scene the viewer understands: Those chips are the engine room of the AI race Who gets them",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-26-evidence-confidence-lens",
+        "entry": "entry-26",
+        "camera": "camera-route-26",
+        "main_motion": "motion-logic-26",
+        "metaphor": "evidence-confidence-lens"
+      },
+      "beats": [
+        {
+          "t": 721.7,
+          "word_idx": 2077,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 723.68,
+          "word_idx": 2085,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 725.8,
+          "word_idx": 2090,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 727.48,
+          "word_idx": 2098,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 729.36,
+          "word_idx": 2106,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 731.18,
+          "word_idx": 2111,
+          "element": "semantic-event-6",
+          "action": "enter"
+        }
+      ]
+    },
+    {
+      "id": "S027",
+      "kind": "explainer",
+      "file": "src/scenes/S027.tsx",
+      "start": 736.56,
+      "end": 749.26,
+      "type": "scale",
+      "explains": "After this scene the viewer understands: videos to talk to a chatbot at two in the morning this fight",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-27-future-outcome-branches",
+        "entry": "entry-27",
+        "camera": "camera-route-27",
+        "main_motion": "motion-logic-27",
+        "metaphor": "future-outcome-branches"
+      },
+      "beats": [
+        {
+          "t": 736.56,
+          "word_idx": 2125,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 738.12,
+          "word_idx": 2130,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 739.98,
+          "word_idx": 2136,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 742.02,
+          "word_idx": 2141,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 743.78,
+          "word_idx": 2147,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 745.32,
+          "word_idx": 2150,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 747.14,
+          "word_idx": 2155,
+          "element": "semantic-event-7",
+          "action": "focus"
+        },
+        {
+          "t": 749.12,
+          "word_idx": 2162,
+          "element": "semantic-event-8",
+          "action": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "S028",
+      "kind": "explainer",
+      "file": "src/scenes/S028.tsx",
+      "start": 766.94,
+      "end": 780.64,
+      "type": "cause-effect",
+      "explains": "After this scene the viewer understands: also expected to face questions in the coming days The truth is we",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-28-viewer-verdict-scale",
+        "entry": "entry-28",
+        "camera": "camera-route-28",
+        "main_motion": "motion-logic-28",
+        "metaphor": "viewer-verdict-scale"
+      },
+      "beats": [
+        {
+          "t": 766.94,
+          "word_idx": 2215,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 768.8,
+          "word_idx": 2222,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 770.8,
+          "word_idx": 2228,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 772.64,
+          "word_idx": 2236,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 774.74,
+          "word_idx": 2242,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 776.76,
+          "word_idx": 2247,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 778.36,
+          "word_idx": 2252,
+          "element": "semantic-event-7",
+          "action": "focus"
+        },
+        {
+          "t": 779.8,
+          "word_idx": 2256,
+          "element": "semantic-event-8",
+          "action": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "S029",
+      "kind": "explainer",
+      "file": "src/scenes/S029.tsx",
+      "start": 810.26,
+      "end": 839.83,
+      "type": "timeline",
+      "explains": "After this scene the viewer understands: is nonrefundable If this video made you rethink what you thought you knew",
+      "real_assets": [],
+      "bridge_in": "The moving evidence edge becomes the first object in this scene.",
+      "bridge_out": "The active object exits in the direction of the next authenticated image.",
+      "fingerprint": {
+        "layout": "layout-29-light-return-to-stage",
+        "entry": "entry-29",
+        "camera": "camera-route-29",
+        "main_motion": "motion-logic-29",
+        "metaphor": "light-return-to-stage"
+      },
+      "beats": [
+        {
+          "t": 810.26,
+          "word_idx": 2360,
+          "element": "semantic-event-1",
+          "action": "enter"
+        },
+        {
+          "t": 812.14,
+          "word_idx": 2363,
+          "element": "semantic-event-2",
+          "action": "focus"
+        },
+        {
+          "t": 814.24,
+          "word_idx": 2375,
+          "element": "semantic-event-3",
+          "action": "transfer"
+        },
+        {
+          "t": 816.24,
+          "word_idx": 2381,
+          "element": "semantic-event-4",
+          "action": "resolve"
+        },
+        {
+          "t": 818.1,
+          "word_idx": 2389,
+          "element": "semantic-event-5",
+          "action": "reframe"
+        },
+        {
+          "t": 820.0,
+          "word_idx": 2398,
+          "element": "semantic-event-6",
+          "action": "enter"
+        },
+        {
+          "t": 822.14,
+          "word_idx": 2405,
+          "element": "semantic-event-7",
+          "action": "focus"
+        },
+        {
+          "t": 823.62,
+          "word_idx": 2414,
+          "element": "semantic-event-8",
+          "action": "transfer"
+        },
+        {
+          "t": 825.96,
+          "word_idx": 2419,
+          "element": "semantic-event-9",
+          "action": "resolve"
+        },
+        {
+          "t": 827.74,
+          "word_idx": 2425,
+          "element": "semantic-event-10",
+          "action": "reframe"
+        },
+        {
+          "t": 830.02,
+          "word_idx": 2431,
+          "element": "semantic-event-11",
+          "action": "enter"
+        },
+        {
+          "t": 831.88,
+          "word_idx": 2438,
+          "element": "semantic-event-12",
+          "action": "focus"
+        },
+        {
+          "t": 833.88,
+          "word_idx": 2445,
+          "element": "semantic-event-13",
+          "action": "transfer"
+        },
+        {
+          "t": 835.74,
+          "word_idx": 2450,
+          "element": "semantic-event-14",
+          "action": "resolve"
+        },
+        {
+          "t": 837.92,
+          "word_idx": 2455,
+          "element": "semantic-event-15",
+          "action": "reframe"
+        },
+        {
+          "t": 839.24,
+          "word_idx": 2459,
+          "element": "semantic-event-16",
+          "action": "enter"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "H0001",
+      "start": 0.0,
+      "end": 5.14,
+      "base": "video",
+      "type": "cold-open-proof",
+      "assets": [
+        "A0026"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into He resigned Eleven days later",
+      "anchor_word_idx": 0,
+      "caption": "He resigned Eleven days later he was back And on the",
+      "paragraph": 1,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0002",
+      "start": 5.14,
+      "end": 15.26,
+      "base": "explainer",
+      "type": "kinetic-evidence",
+      "assets": [],
+      "transition_in": "aperture-pass",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into back his company's stock jumped",
+      "anchor_word_idx": 16,
+      "caption": "back his company's stock jumped more than thirty percent adding nearly",
+      "paragraph": 1,
+      "scene": "S001"
+    },
+    {
+      "id": "H0003",
+      "start": 15.26,
+      "end": 20.34,
+      "base": "video",
+      "type": "portrait-context",
+      "assets": [
+        "A0027"
+      ],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into day gain in market value",
+      "anchor_word_idx": 42,
+      "caption": "day gain in market value for any American company on record",
+      "paragraph": 1,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0004",
+      "start": 20.34,
+      "end": 27.18,
+      "base": "still",
+      "type": "hardware-detail",
+      "assets": [
+        "A0001"
+      ],
+      "transition_in": "chip-edge-wipe",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into week that same man spent",
+      "anchor_word_idx": 55,
+      "caption": "week that same man spent almost twelve hours behind closed doors",
+      "paragraph": 1,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "measured_push_in"
+    },
+    {
+      "id": "H0005",
+      "start": 27.18,
+      "end": 32.64,
+      "base": "video",
+      "type": "headline-reveal",
+      "assets": [
+        "A0028"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into is facing the Senate in",
+      "anchor_word_idx": 73,
+      "caption": "is facing the Senate in public Not about the affair Not",
+      "paragraph": 1,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0006",
+      "start": 32.64,
+      "end": 38.1,
+      "base": "video",
+      "type": "market-reaction",
+      "assets": [
+        "A0029"
+      ],
+      "transition_in": "caption-match",
+      "why": "match",
+      "bridge": "The previous handoff resolves into About a number A number",
+      "anchor_word_idx": 88,
+      "caption": "About a number A number he told lawmakers he could not",
+      "paragraph": 1,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0007",
+      "start": 38.1,
+      "end": 48.2,
+      "base": "explainer",
+      "type": "timeline-beat",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into with me because I will",
+      "anchor_word_idx": 101,
+      "caption": "with me because I will give you that number before this",
+      "paragraph": 1,
+      "scene": "S002"
+    },
+    {
+      "id": "H0008",
+      "start": 48.2,
+      "end": 53.56,
+      "base": "video",
+      "type": "relationship-context",
+      "assets": [
+        "A0030"
+      ],
+      "transition_in": "axis-fold",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into I am not here to",
+      "anchor_word_idx": 135,
+      "caption": "I am not here to gossip and I am not here",
+      "paragraph": 2,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0009",
+      "start": 53.56,
+      "end": 60.22,
+      "base": "still",
+      "type": "policy-mechanism",
+      "assets": [
+        "A0002"
+      ],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into only alleged and what nobody",
+      "anchor_word_idx": 160,
+      "caption": "only alleged and what nobody knows yet Because this story has",
+      "paragraph": 2,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "lateral_evidence_scan"
+    },
+    {
+      "id": "H0010",
+      "start": 60.22,
+      "end": 65.44,
+      "base": "video",
+      "type": "committee-proof",
+      "assets": [
+        "A0038"
+      ],
+      "transition_in": "heat-sink-slide",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into affair A suspected spy Smuggled",
+      "anchor_word_idx": 175,
+      "caption": "affair A suspected spy Smuggled chips The White House A board",
+      "paragraph": 2,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0011",
+      "start": 65.44,
+      "end": 70.7,
+      "base": "video",
+      "type": "route-explanation",
+      "assets": [
+        "A0039"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into that said no and then",
+      "anchor_word_idx": 188,
+      "caption": "that said no and then said yes And a Denny's Yes",
+      "paragraph": 2,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0012",
+      "start": 70.7,
+      "end": 80.86,
+      "base": "explainer",
+      "type": "authority-handoff",
+      "assets": [],
+      "transition_in": "committee-door",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into Denny's First who we are",
+      "anchor_word_idx": 201,
+      "caption": "Denny's First who we are talking about Jensen Huang is the",
+      "paragraph": 2,
+      "scene": "S003"
+    },
+    {
+      "id": "H0013",
+      "start": 80.86,
+      "end": 86.18,
+      "base": "video",
+      "type": "memory-gap",
+      "assets": [
+        "A0040"
+      ],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into have ever touched If AI",
+      "anchor_word_idx": 229,
+      "caption": "have ever touched If AI is a gold rush he sells",
+      "paragraph": 3,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0014",
+      "start": 86.18,
+      "end": 92.76,
+      "base": "still",
+      "type": "closing-callback",
+      "assets": [
+        "A0003"
+      ],
+      "transition_in": "market-ticker-push",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into and half the mountain He",
+      "anchor_word_idx": 244,
+      "caption": "and half the mountain He is also famous for the leather",
+      "paragraph": 3,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "portrait_reframe"
+    },
+    {
+      "id": "H0015",
+      "start": 92.76,
+      "end": 98.0,
+      "base": "video",
+      "type": "cold-open-proof",
+      "assets": [
+        "A0073"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into before he did We will",
+      "anchor_word_idx": 265,
+      "caption": "before he did We will get to that The first crack",
+      "paragraph": 3,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0016",
+      "start": 98.0,
+      "end": 103.26,
+      "base": "video",
+      "type": "kinetic-evidence",
+      "assets": [
+        "A0074"
+      ],
+      "transition_in": "paper-crease",
+      "why": "match",
+      "bridge": "The previous handoff resolves into twenty five when the New",
+      "anchor_word_idx": 281,
+      "caption": "twenty five when the New York Times reported that the Commerce",
+      "paragraph": 4,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0017",
+      "start": 103.26,
+      "end": 113.24,
+      "base": "explainer",
+      "type": "portrait-context",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into called Megaspeed over whether it",
+      "anchor_word_idx": 298,
+      "caption": "called Megaspeed over whether it was helping Chinese firms get around",
+      "paragraph": 4,
+      "scene": "S004"
+    },
+    {
+      "id": "H0018",
+      "start": 113.24,
+      "end": 118.54,
+      "base": "video",
+      "type": "hardware-detail",
+      "assets": [
+        "A0075"
+      ],
+      "transition_in": "server-rack-travel",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into Megaspeed's chief executive a woman",
+      "anchor_word_idx": 326,
+      "caption": "Megaspeed's chief executive a woman named Alice Huang no relation same",
+      "paragraph": 4,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0019",
+      "start": 118.54,
+      "end": 125.26,
+      "base": "still",
+      "type": "headline-reveal",
+      "assets": [
+        "A0004"
+      ],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into a plot twist had socialized",
+      "anchor_word_idx": 343,
+      "caption": "a plot twist had socialized with Jensen Huang According to reporting",
+      "paragraph": 4,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "slow_orbit_crop"
+    },
+    {
+      "id": "H0020",
+      "start": 125.26,
+      "end": 130.74,
+      "base": "video",
+      "type": "market-reaction",
+      "assets": [
+        "A0076"
+      ],
+      "transition_in": "vote-ring-collapse",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into about her back then he",
+      "anchor_word_idx": 361,
+      "caption": "about her back then he denied any inappropriate relationship Then came",
+      "paragraph": 4,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0021",
+      "start": 130.74,
+      "end": 140.34,
+      "base": "explainer",
+      "type": "timeline-beat",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into October twenty ninth twenty twenty",
+      "anchor_word_idx": 372,
+      "caption": "October twenty ninth twenty twenty six The Times reported citing people",
+      "paragraph": 5,
+      "scene": "S005"
+    },
+    {
+      "id": "H0022",
+      "start": 140.34,
+      "end": 145.8,
+      "base": "video",
+      "type": "relationship-context",
+      "assets": [
+        "A0077"
+      ],
+      "transition_in": "map-route-carry",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into intelligence asset and that surveillance",
+      "anchor_word_idx": 397,
+      "caption": "intelligence asset and that surveillance of her had revealed a close",
+      "paragraph": 5,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0023",
+      "start": 145.8,
+      "end": 155.9,
+      "base": "explainer",
+      "type": "policy-mechanism",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into Huang whose identity was uncovered",
+      "anchor_word_idx": 411,
+      "caption": "Huang whose identity was uncovered through a standard process called unmasking",
+      "paragraph": 5,
+      "scene": "S006"
+    },
+    {
+      "id": "H0024",
+      "start": 155.9,
+      "end": 161.2,
+      "base": "video",
+      "type": "committee-proof",
+      "assets": [
+        "A0078"
+      ],
+      "transition_in": "evidence-window",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into the kind of warning you",
+      "anchor_word_idx": 437,
+      "caption": "the kind of warning you would expect if you were being",
+      "paragraph": 5,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0025",
+      "start": 161.2,
+      "end": 167.86,
+      "base": "still",
+      "type": "route-explanation",
+      "assets": [
+        "A0005"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into employees a note admitting to",
+      "anchor_word_idx": 454,
+      "caption": "employees a note admitting to marital infidelity and Nvidia opened an",
+      "paragraph": 5,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "vertical_context_climb"
+    },
+    {
+      "id": "H0026",
+      "start": 167.86,
+      "end": 173.18,
+      "base": "video",
+      "type": "authority-handoff",
+      "assets": [
+        "A0079"
+      ],
+      "transition_in": "aperture-pass",
+      "why": "match",
+      "bridge": "The previous handoff resolves into second because I want to",
+      "anchor_word_idx": 470,
+      "caption": "second because I want to be careful and you should be",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0027",
+      "start": 173.18,
+      "end": 178.5,
+      "base": "video",
+      "type": "memory-gap",
+      "assets": [
+        "A0080"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into is what is actually on",
+      "anchor_word_idx": 488,
+      "caption": "is what is actually on the record The New York Times",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0028",
+      "start": 178.5,
+      "end": 188.36,
+      "base": "explainer",
+      "type": "closing-callback",
+      "assets": [],
+      "transition_in": "chip-edge-wipe",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into of China's Ministry of State",
+      "anchor_word_idx": 508,
+      "caption": "of China's Ministry of State Security from the spring of twenty",
+      "paragraph": 6,
+      "scene": "S007"
+    },
+    {
+      "id": "H0029",
+      "start": 188.36,
+      "end": 193.76,
+      "base": "video",
+      "type": "cold-open-proof",
+      "assets": [
+        "A0041"
+      ],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into with spying on Huang or",
+      "anchor_word_idx": 543,
+      "caption": "with spying on Huang or passing along national security secrets CNN",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0030",
+      "start": 193.76,
+      "end": 200.72,
+      "base": "still",
+      "type": "kinetic-evidence",
+      "assets": [
+        "A0006"
+      ],
+      "transition_in": "caption-match",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into officials disagreed about how strong",
+      "anchor_word_idx": 556,
+      "caption": "officials disagreed about how strong the evidence was Attorney General Todd",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "diagonal_subject_follow"
+    },
+    {
+      "id": "H0031",
+      "start": 200.72,
+      "end": 205.98,
+      "base": "video",
+      "type": "portrait-context",
+      "assets": [
+        "A0042"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into about who she is or",
+      "anchor_word_idx": 576,
+      "caption": "about who she is or is not In a briefing to",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0032",
+      "start": 205.98,
+      "end": 211.26,
+      "base": "video",
+      "type": "hardware-detail",
+      "assets": [
+        "A0043"
+      ],
+      "transition_in": "axis-fold",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into reportedly said there was no",
+      "anchor_word_idx": 590,
+      "caption": "reportedly said there was no evidence China directed her to start",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0033",
+      "start": 211.26,
+      "end": 221.24,
+      "base": "explainer",
+      "type": "headline-reveal",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into over significant intelligence while also",
+      "anchor_word_idx": 608,
+      "caption": "over significant intelligence while also saying new information could change that",
+      "paragraph": 6,
+      "scene": "S008"
+    },
+    {
+      "id": "H0034",
+      "start": 221.24,
+      "end": 226.52,
+      "base": "video",
+      "type": "market-reaction",
+      "assets": [
+        "A0044"
+      ],
+      "transition_in": "heat-sink-slide",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into of twenty twenty five and",
+      "anchor_word_idx": 635,
+      "caption": "of twenty twenty five and called media reports unsupported by verifiable",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0035",
+      "start": 226.52,
+      "end": 232.56,
+      "base": "still",
+      "type": "timeline-beat",
+      "assets": [
+        "A0007"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into Singapore said it investigated her",
+      "anchor_word_idx": 648,
+      "caption": "Singapore said it investigated her over possible false declarations in server",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "rack_focus_simulation"
+    },
+    {
+      "id": "H0036",
+      "start": 232.56,
+      "end": 237.88,
+      "base": "video",
+      "type": "relationship-context",
+      "assets": [
+        "A0081"
+      ],
+      "transition_in": "committee-door",
+      "why": "match",
+      "bridge": "The previous handoff resolves into espionage and concluded there was",
+      "anchor_word_idx": 661,
+      "caption": "espionage and concluded there was insufficient evidence on that point though",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0037",
+      "start": 237.88,
+      "end": 242.98,
+      "base": "video",
+      "type": "policy-mechanism",
+      "assets": [
+        "A0082"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into stern warning and was barred",
+      "anchor_word_idx": 675,
+      "caption": "stern warning and was barred from re entering the country So",
+      "paragraph": 6,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0038",
+      "start": 242.98,
+      "end": 253.1,
+      "base": "explainer",
+      "type": "committee-proof",
+      "assets": [],
+      "transition_in": "market-ticker-push",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into spy the word suspected is",
+      "anchor_word_idx": 690,
+      "caption": "spy the word suspected is doing an enormous amount of heavy",
+      "paragraph": 6,
+      "scene": "S009"
+    },
+    {
+      "id": "H0039",
+      "start": 253.1,
+      "end": 258.28,
+      "base": "video",
+      "type": "route-explanation",
+      "assets": [
+        "A0083"
+      ],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into is the twist that stunned",
+      "anchor_word_idx": 714,
+      "caption": "is the twist that stunned even Silicon Valley On November twelfth",
+      "paragraph": 7,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0040",
+      "start": 258.28,
+      "end": 265.26,
+      "base": "still",
+      "type": "authority-handoff",
+      "assets": [
+        "A0008"
+      ],
+      "transition_in": "paper-crease",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into that Huang had resigned as",
+      "anchor_word_idx": 727,
+      "caption": "that Huang had resigned as CEO president and board member The",
+      "paragraph": 7,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "caption_led_pan"
+    },
+    {
+      "id": "H0041",
+      "start": 265.26,
+      "end": 270.56,
+      "base": "video",
+      "type": "memory-gap",
+      "assets": [
+        "A0084"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into Colette Kress became interim CEO",
+      "anchor_word_idx": 743,
+      "caption": "Colette Kress became interim CEO Why did the board act",
+      "paragraph": 7,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0042",
+      "start": 270.56,
+      "end": 275.8,
+      "base": "video",
+      "type": "closing-callback",
+      "assets": [
+        "A0085"
+      ],
+      "transition_in": "server-rack-travel",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into Reporting from Wired said its",
+      "anchor_word_idx": 753,
+      "caption": "Reporting from Wired said its main concern was a lack of",
+      "paragraph": 7,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0043",
+      "start": 275.8,
+      "end": 285.82,
+      "base": "explainer",
+      "type": "cold-open-proof",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into board chair himself said Huang",
+      "anchor_word_idx": 770,
+      "caption": "board chair himself said Huang was out because of his personal",
+      "paragraph": 7,
+      "scene": "S010"
+    },
+    {
+      "id": "H0044",
+      "start": 285.82,
+      "end": 291.14,
+      "base": "video",
+      "type": "kinetic-evidence",
+      "assets": [
+        "A0045"
+      ],
+      "transition_in": "vote-ring-collapse",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into which the company's code of",
+      "anchor_word_idx": 802,
+      "caption": "which the company's code of conduct prohibits Meanwhile the internet did",
+      "paragraph": 7,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0045",
+      "start": 291.14,
+      "end": 297.96,
+      "base": "still",
+      "type": "portrait-context",
+      "assets": [
+        "A0009"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into internet does Memes everywhere A",
+      "anchor_word_idx": 815,
+      "caption": "internet does Memes everywhere A Denny's in San Jose took down",
+      "paragraph": 8,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "reverse_pullback"
+    },
+    {
+      "id": "H0046",
+      "start": 297.96,
+      "end": 303.1,
+      "base": "video",
+      "type": "hardware-detail",
+      "assets": [
+        "A0046"
+      ],
+      "transition_in": "map-route-carry",
+      "why": "match",
+      "bridge": "The previous handoff resolves into first sketched out their idea",
+      "anchor_word_idx": 834,
+      "caption": "first sketched out their idea The next day it announced it",
+      "paragraph": 8,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0047",
+      "start": 303.1,
+      "end": 308.3,
+      "base": "video",
+      "type": "headline-reveal",
+      "assets": [
+        "A0047"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into everyone that Huang started his",
+      "anchor_word_idx": 852,
+      "caption": "everyone that Huang started his career at Denny's as a dishwasher",
+      "paragraph": 8,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0048",
+      "start": 308.3,
+      "end": 318.28,
+      "base": "explainer",
+      "type": "market-reaction",
+      "assets": [],
+      "transition_in": "evidence-window",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into billionaire scandal like a pancake",
+      "anchor_word_idx": 867,
+      "caption": "billionaire scandal like a pancake chain doing public relations But then",
+      "paragraph": 8,
+      "scene": "S011"
+    },
+    {
+      "id": "H0049",
+      "start": 318.28,
+      "end": 323.66,
+      "base": "video",
+      "type": "timeline-beat",
+      "assets": [
+        "A0048"
+      ],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into him The same day Huang",
+      "anchor_word_idx": 894,
+      "caption": "him The same day Huang posted that he had made serious",
+      "paragraph": 9,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0050",
+      "start": 323.66,
+      "end": 329.98,
+      "base": "still",
+      "type": "relationship-context",
+      "assets": [
+        "A0010"
+      ],
+      "transition_in": "aperture-pass",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into return if it served shareholders",
+      "anchor_word_idx": 911,
+      "caption": "return if it served shareholders and the country Three days later",
+      "paragraph": 9,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "hinged_document_turn"
+    },
+    {
+      "id": "H0051",
+      "start": 329.98,
+      "end": 335.24,
+      "base": "video",
+      "type": "policy-mechanism",
+      "assets": [
+        "A0049"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into chance On November twenty third",
+      "anchor_word_idx": 929,
+      "caption": "chance On November twenty third Nvidia announced that the board had",
+      "paragraph": 9,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0052",
+      "start": 335.24,
+      "end": 345.38,
+      "base": "explainer",
+      "type": "committee-proof",
+      "assets": [],
+      "transition_in": "chip-edge-wipe",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into bring him back saying it",
+      "anchor_word_idx": 943,
+      "caption": "bring him back saying it was satisfied with his candor and",
+      "paragraph": 9,
+      "scene": "S012"
+    },
+    {
+      "id": "H0053",
+      "start": 345.38,
+      "end": 350.62,
+      "base": "video",
+      "type": "route-explanation",
+      "assets": [
+        "A0086"
+      ],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into risk Trump told CNBC he",
+      "anchor_word_idx": 977,
+      "caption": "risk Trump told CNBC he had talked to the board directly",
+      "paragraph": 9,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0054",
+      "start": 350.62,
+      "end": 360.5,
+      "base": "explainer",
+      "type": "authority-handoff",
+      "assets": [],
+      "transition_in": "caption-match",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into convinced them and Semafor reported",
+      "anchor_word_idx": 991,
+      "caption": "convinced them and Semafor reported he even joined a board meeting",
+      "paragraph": 9,
+      "scene": "S013"
+    },
+    {
+      "id": "H0055",
+      "start": 360.5,
+      "end": 365.64,
+      "base": "video",
+      "type": "memory-gap",
+      "assets": [
+        "A0087"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into side here and it would",
+      "anchor_word_idx": 1022,
+      "caption": "side here and it would be dishonest to skip it At",
+      "paragraph": 10,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0056",
+      "start": 365.64,
+      "end": 371.68,
+      "base": "still",
+      "type": "closing-callback",
+      "assets": [
+        "A0011"
+      ],
+      "transition_in": "axis-fold",
+      "why": "match",
+      "bridge": "The previous handoff resolves into returning Huang reportedly apologized to",
+      "anchor_word_idx": 1039,
+      "caption": "returning Huang reportedly apologized to employees for breaking the company's code",
+      "paragraph": 10,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "foreground_parallax"
+    },
+    {
+      "id": "H0057",
+      "start": 371.68,
+      "end": 377.18,
+      "base": "video",
+      "type": "cold-open-proof",
+      "assets": [
+        "A0088"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into himself He said he is",
+      "anchor_word_idx": 1057,
+      "caption": "himself He said he is in therapy every day and that",
+      "paragraph": 10,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0058",
+      "start": 377.18,
+      "end": 382.28,
+      "base": "video",
+      "type": "kinetic-evidence",
+      "assets": [
+        "A0089"
+      ],
+      "transition_in": "heat-sink-slide",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into feedback going to the board",
+      "anchor_word_idx": 1076,
+      "caption": "feedback going to the board every month You can think what",
+      "paragraph": 10,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0059",
+      "start": 382.28,
+      "end": 392.64,
+      "base": "explainer",
+      "type": "portrait-context",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into image the head of the",
+      "anchor_word_idx": 1096,
+      "caption": "image the head of the company building the brains of the",
+      "paragraph": 10,
+      "scene": "S014"
+    },
+    {
+      "id": "H0060",
+      "start": 392.64,
+      "end": 398.0,
+      "base": "video",
+      "type": "hardware-detail",
+      "assets": [
+        "A0090"
+      ],
+      "transition_in": "committee-door",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into Reporting offers a few reasons",
+      "anchor_word_idx": 1130,
+      "caption": "Reporting offers a few reasons The New York Times said Trump",
+      "paragraph": 11,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0061",
+      "start": 398.0,
+      "end": 404.66,
+      "base": "still",
+      "type": "headline-reveal",
+      "assets": [
+        "A0012"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into as essential to the economy",
+      "anchor_word_idx": 1149,
+      "caption": "as essential to the economy and the stock market Reuters reported",
+      "paragraph": 11,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "center_to_detail"
+    },
+    {
+      "id": "H0062",
+      "start": 404.66,
+      "end": 409.92,
+      "base": "video",
+      "type": "market-reaction",
+      "assets": [
+        "A0091"
+      ],
+      "transition_in": "market-ticker-push",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into a defender of American open",
+      "anchor_word_idx": 1172,
+      "caption": "a defender of American open weight AI models The Wall Street",
+      "paragraph": 11,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0063",
+      "start": 409.92,
+      "end": 415.24,
+      "base": "video",
+      "type": "timeline-beat",
+      "assets": [
+        "A0092"
+      ],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into Blanche told them the Justice",
+      "anchor_word_idx": 1188,
+      "caption": "Blanche told them the Justice Department had no evidence Huang broke",
+      "paragraph": 11,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0064",
+      "start": 415.24,
+      "end": 425.26,
+      "base": "explainer",
+      "type": "relationship-context",
+      "assets": [],
+      "transition_in": "paper-crease",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into subject of any investigation Critics",
+      "anchor_word_idx": 1209,
+      "caption": "subject of any investigation Critics point to reporting that Trump had",
+      "paragraph": 11,
+      "scene": "S015"
+    },
+    {
+      "id": "H0065",
+      "start": 425.26,
+      "end": 430.72,
+      "base": "video",
+      "type": "policy-mechanism",
+      "assets": [
+        "A0093"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into disputes Both things can be",
+      "anchor_word_idx": 1237,
+      "caption": "disputes Both things can be debated at once Welcome to Washington",
+      "paragraph": 11,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0066",
+      "start": 430.72,
+      "end": 436.76,
+      "base": "still",
+      "type": "committee-proof",
+      "assets": [
+        "A0013"
+      ],
+      "transition_in": "server-rack-travel",
+      "why": "match",
+      "bridge": "The previous handoff resolves into Here is where it gets",
+      "anchor_word_idx": 1248,
+      "caption": "Here is where it gets political in a way that is",
+      "paragraph": 12,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "measured_push_in"
+    },
+    {
+      "id": "H0067",
+      "start": 436.76,
+      "end": 442.04,
+      "base": "video",
+      "type": "route-explanation",
+      "assets": [
+        "A0050"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into directions Republican chairs of three",
+      "anchor_word_idx": 1267,
+      "caption": "directions Republican chairs of three House committees said the reinstatement did",
+      "paragraph": 12,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0068",
+      "start": 442.04,
+      "end": 447.08,
+      "base": "video",
+      "type": "authority-handoff",
+      "assets": [
+        "A0051"
+      ],
+      "transition_in": "vote-ring-collapse",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into erase the national security questions",
+      "anchor_word_idx": 1279,
+      "caption": "erase the national security questions Democratic Senator Elizabeth Warren called it",
+      "paragraph": 12,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0069",
+      "start": 447.08,
+      "end": 457.0,
+      "base": "explainer",
+      "type": "memory-gap",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into reckless Meanwhile supporters including a",
+      "anchor_word_idx": 1290,
+      "caption": "reckless Meanwhile supporters including a long list of tech executives and",
+      "paragraph": 12,
+      "scene": "S016"
+    },
+    {
+      "id": "H0070",
+      "start": 457.0,
+      "end": 462.42,
+      "base": "video",
+      "type": "closing-callback",
+      "assets": [
+        "A0052"
+      ],
+      "transition_in": "map-route-carry",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into most important AI leaders Some",
+      "anchor_word_idx": 1318,
+      "caption": "most important AI leaders Some even called the whole thing choreographed",
+      "paragraph": 12,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0071",
+      "start": 462.42,
+      "end": 469.0,
+      "base": "still",
+      "type": "cold-open-proof",
+      "assets": [
+        "A0014"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into has shown public proof of",
+      "anchor_word_idx": 1330,
+      "caption": "has shown public proof of that and the people suggesting it",
+      "paragraph": 12,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "lateral_evidence_scan"
+    },
+    {
+      "id": "H0072",
+      "start": 469.0,
+      "end": 474.2,
+      "base": "video",
+      "type": "kinetic-evidence",
+      "assets": [
+        "A0053"
+      ],
+      "transition_in": "evidence-window",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into from inside the same administration",
+      "anchor_word_idx": 1351,
+      "caption": "from inside the same administration said the real question was never",
+      "paragraph": 12,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0073",
+      "start": 474.2,
+      "end": 479.52,
+      "base": "video",
+      "type": "portrait-context",
+      "assets": [
+        "A0054"
+      ],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into Nvidia knew its customers and",
+      "anchor_word_idx": 1367,
+      "caption": "Nvidia knew its customers and made sure its chips were not",
+      "paragraph": 12,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0074",
+      "start": 479.52,
+      "end": 489.52,
+      "base": "explainer",
+      "type": "hardware-detail",
+      "assets": [],
+      "transition_in": "aperture-pass",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into So let us follow the",
+      "anchor_word_idx": 1383,
+      "caption": "So let us follow the chips This is the part that",
+      "paragraph": 13,
+      "scene": "S017"
+    },
+    {
+      "id": "H0075",
+      "start": 489.52,
+      "end": 494.58,
+      "base": "video",
+      "type": "headline-reveal",
+      "assets": [
+        "A0031"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into Times it bought more than",
+      "anchor_word_idx": 1415,
+      "caption": "Times it bought more than four billion dollars of Nvidia chips",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0076",
+      "start": 494.58,
+      "end": 500.98,
+      "base": "still",
+      "type": "market-reaction",
+      "assets": [
+        "A0015"
+      ],
+      "transition_in": "chip-edge-wipe",
+      "why": "match",
+      "bridge": "The previous handoff resolves into told Nvidia in May of",
+      "anchor_word_idx": 1429,
+      "caption": "told Nvidia in May of twenty twenty five to hand over",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "portrait_reframe"
+    },
+    {
+      "id": "H0077",
+      "start": 500.98,
+      "end": 506.2,
+      "base": "video",
+      "type": "timeline-beat",
+      "assets": [
+        "A0032"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into Megaspeed on a no sell",
+      "anchor_word_idx": 1449,
+      "caption": "Megaspeed on a no sell list the following month But the",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0078",
+      "start": 506.2,
+      "end": 511.38,
+      "base": "video",
+      "type": "relationship-context",
+      "assets": [
+        "A0033"
+      ],
+      "transition_in": "caption-match",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into reported that Megaspeed's Malaysian subsidiary",
+      "anchor_word_idx": 1464,
+      "caption": "reported that Megaspeed's Malaysian subsidiary kept receiving large shipments for eight",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0079",
+      "start": 511.38,
+      "end": 521.4,
+      "base": "explainer",
+      "type": "policy-mechanism",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into including more than eight hundred",
+      "anchor_word_idx": 1477,
+      "caption": "including more than eight hundred million dollars of export controlled technology",
+      "paragraph": 13,
+      "scene": "S018"
+    },
+    {
+      "id": "H0080",
+      "start": 521.4,
+      "end": 526.74,
+      "base": "video",
+      "type": "committee-proof",
+      "assets": [
+        "A0034"
+      ],
+      "transition_in": "axis-fold",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into parts On November twenty third",
+      "anchor_word_idx": 1505,
+      "caption": "parts On November twenty third the government added Megaspeed and several",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0081",
+      "start": 526.74,
+      "end": 532.82,
+      "base": "still",
+      "type": "route-explanation",
+      "assets": [
+        "A0016"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into List which blocks them from",
+      "anchor_word_idx": 1520,
+      "caption": "List which blocks them from buying American technology Megaspeed says it",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "slow_orbit_crop"
+    },
+    {
+      "id": "H0082",
+      "start": 532.82,
+      "end": 538.0,
+      "base": "video",
+      "type": "authority-handoff",
+      "assets": [
+        "A0035"
+      ],
+      "transition_in": "heat-sink-slide",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into business Prosecutors are examining whether",
+      "anchor_word_idx": 1536,
+      "caption": "business Prosecutors are examining whether it diverted restricted chips as part",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0083",
+      "start": 538.0,
+      "end": 548.1,
+      "base": "explainer",
+      "type": "memory-gap",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into scheme and Nvidia has reportedly",
+      "anchor_word_idx": 1550,
+      "caption": "scheme and Nvidia has reportedly been subpoenaed as a witness in",
+      "paragraph": 13,
+      "scene": "S019"
+    },
+    {
+      "id": "H0084",
+      "start": 548.1,
+      "end": 553.48,
+      "base": "video",
+      "type": "closing-callback",
+      "assets": [
+        "A0036"
+      ],
+      "transition_in": "committee-door",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into attorney general has also subpoenaed",
+      "anchor_word_idx": 1577,
+      "caption": "attorney general has also subpoenaed Nvidia and the Wall Street Journal",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0085",
+      "start": 553.48,
+      "end": 563.08,
+      "base": "explainer",
+      "type": "cold-open-proof",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into into the company's disclosures in",
+      "anchor_word_idx": 1594,
+      "caption": "into the company's disclosures in what the Times described as an",
+      "paragraph": 13,
+      "scene": "S020"
+    },
+    {
+      "id": "H0086",
+      "start": 563.08,
+      "end": 568.36,
+      "base": "video",
+      "type": "kinetic-evidence",
+      "assets": [
+        "A0037"
+      ],
+      "transition_in": "market-ticker-push",
+      "why": "match",
+      "bridge": "The previous handoff resolves into chips to any customer it",
+      "anchor_word_idx": 1622,
+      "caption": "chips to any customer it believed was diverting them to China",
+      "paragraph": 13,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0087",
+      "start": 568.36,
+      "end": 574.54,
+      "base": "still",
+      "type": "portrait-context",
+      "assets": [
+        "A0017"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into number On Tuesday Huang sat",
+      "anchor_word_idx": 1637,
+      "caption": "number On Tuesday Huang sat for nearly twelve hours of closed",
+      "paragraph": 14,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "vertical_context_climb"
+    },
+    {
+      "id": "H0088",
+      "start": 574.54,
+      "end": 579.86,
+      "base": "video",
+      "type": "hardware-detail",
+      "assets": [
+        "A0055"
+      ],
+      "transition_in": "paper-crease",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into committees In twenty twenty five",
+      "anchor_word_idx": 1652,
+      "caption": "committees In twenty twenty five he had said under oath there",
+      "paragraph": 14,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0089",
+      "start": 579.86,
+      "end": 585.24,
+      "base": "video",
+      "type": "headline-reveal",
+      "assets": [
+        "A0056"
+      ],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into chip diversion This time according",
+      "anchor_word_idx": 1669,
+      "caption": "chip diversion This time according to the committees he said he",
+      "paragraph": 14,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0090",
+      "start": 585.24,
+      "end": 595.24,
+      "base": "explainer",
+      "type": "market-reaction",
+      "assets": [],
+      "transition_in": "server-rack-travel",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into smuggling had occurred and did",
+      "anchor_word_idx": 1685,
+      "caption": "smuggling had occurred and did not deny it Lawmakers from both",
+      "paragraph": 14,
+      "scene": "S021"
+    },
+    {
+      "id": "H0091",
+      "start": 595.24,
+      "end": 600.62,
+      "base": "video",
+      "type": "timeline-beat",
+      "assets": [
+        "A0057"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into he stopped short of saying",
+      "anchor_word_idx": 1716,
+      "caption": "he stopped short of saying Nvidia itself was involved They also",
+      "paragraph": 14,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0092",
+      "start": 600.62,
+      "end": 607.42,
+      "base": "still",
+      "type": "relationship-context",
+      "assets": [
+        "A0018"
+      ],
+      "transition_in": "vote-ring-collapse",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into Huang had unmonitored access at",
+      "anchor_word_idx": 1731,
+      "caption": "Huang had unmonitored access at least once to his phone and",
+      "paragraph": 14,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "diagonal_subject_follow"
+    },
+    {
+      "id": "H0093",
+      "start": 607.42,
+      "end": 612.76,
+      "base": "video",
+      "type": "policy-mechanism",
+      "assets": [
+        "A0058"
+      ],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into held sensitive nonpublic Nvidia business",
+      "anchor_word_idx": 1751,
+      "caption": "held sensitive nonpublic Nvidia business information Huang says he does not",
+      "paragraph": 14,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0094",
+      "start": 612.76,
+      "end": 618.18,
+      "base": "video",
+      "type": "committee-proof",
+      "assets": [
+        "A0059"
+      ],
+      "transition_in": "map-route-carry",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into ever shared confidential information with",
+      "anchor_word_idx": 1764,
+      "caption": "ever shared confidential information with her did not believe she was",
+      "paragraph": 14,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0095",
+      "start": 618.18,
+      "end": 628.2,
+      "base": "explainer",
+      "type": "route-explanation",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into briefing from the American government",
+      "anchor_word_idx": 1782,
+      "caption": "briefing from the American government And the number According to a",
+      "paragraph": 14,
+      "scene": "S022"
+    },
+    {
+      "id": "H0096",
+      "start": 628.2,
+      "end": 634.9,
+      "base": "still",
+      "type": "authority-handoff",
+      "assets": [
+        "A0019"
+      ],
+      "transition_in": "evidence-window",
+      "why": "match",
+      "bridge": "The previous handoff resolves into know how many chips Nvidia",
+      "anchor_word_idx": 1810,
+      "caption": "know how many chips Nvidia sold to Megaspeed Not the exact",
+      "paragraph": 15,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "rack_focus_simulation"
+    },
+    {
+      "id": "H0097",
+      "start": 634.9,
+      "end": 640.16,
+      "base": "video",
+      "type": "memory-gap",
+      "assets": [
+        "A0060"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into could not say according to",
+      "anchor_word_idx": 1826,
+      "caption": "could not say according to the committee what due diligence Nvidia",
+      "paragraph": 15,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0098",
+      "start": 640.16,
+      "end": 645.38,
+      "base": "video",
+      "type": "closing-callback",
+      "assets": [
+        "A0061"
+      ],
+      "transition_in": "aperture-pass",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into why Nvidia stopped selling to",
+      "anchor_word_idx": 1841,
+      "caption": "why Nvidia stopped selling to it or how much revenue it",
+      "paragraph": 15,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0099",
+      "start": 645.38,
+      "end": 655.18,
+      "base": "explainer",
+      "type": "cold-open-proof",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into figure from the New York",
+      "anchor_word_idx": 1856,
+      "caption": "figure from the New York Times more than four billion dollars",
+      "paragraph": 15,
+      "scene": "S023"
+    },
+    {
+      "id": "H0100",
+      "start": 655.18,
+      "end": 662.0,
+      "base": "still",
+      "type": "kinetic-evidence",
+      "assets": [
+        "A0020"
+      ],
+      "transition_in": "chip-edge-wipe",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into Nvidia so much so that",
+      "anchor_word_idx": 1887,
+      "caption": "Nvidia so much so that not even a paper clip falls",
+      "paragraph": 15,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "caption_led_pan"
+    },
+    {
+      "id": "H0101",
+      "start": 662.0,
+      "end": 667.22,
+      "base": "video",
+      "type": "portrait-context",
+      "assets": [
+        "A0062"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into to be in a fog",
+      "anchor_word_idx": 1909,
+      "caption": "to be in a fog A Republican congressman accused him of",
+      "paragraph": 15,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0102",
+      "start": 667.22,
+      "end": 672.22,
+      "base": "video",
+      "type": "hardware-detail",
+      "assets": [
+        "A0063"
+      ],
+      "transition_in": "caption-match",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into Another called him naive about",
+      "anchor_word_idx": 1922,
+      "caption": "Another called him naive about China If this were a drinking",
+      "paragraph": 15,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0103",
+      "start": 672.22,
+      "end": 682.24,
+      "base": "explainer",
+      "type": "headline-reveal",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into ambulances To be fair memory",
+      "anchor_word_idx": 1939,
+      "caption": "ambulances To be fair memory is a real thing and lawmakers",
+      "paragraph": 15,
+      "scene": "S024"
+    },
+    {
+      "id": "H0104",
+      "start": 682.24,
+      "end": 688.9,
+      "base": "still",
+      "type": "market-reaction",
+      "assets": [
+        "A0021"
+      ],
+      "transition_in": "axis-fold",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into has been consistent that Nvidia",
+      "anchor_word_idx": 1967,
+      "caption": "has been consistent that Nvidia followed the law In his prepared",
+      "paragraph": 16,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "reverse_pullback"
+    },
+    {
+      "id": "H0105",
+      "start": 688.9,
+      "end": 694.14,
+      "base": "video",
+      "type": "timeline-beat",
+      "assets": [
+        "A0064"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into chips and he pointed to",
+      "anchor_word_idx": 1989,
+      "caption": "chips and he pointed to new steps like a board committee",
+      "paragraph": 16,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0106",
+      "start": 694.14,
+      "end": 699.56,
+      "base": "video",
+      "type": "relationship-context",
+      "assets": [
+        "A0065"
+      ],
+      "transition_in": "heat-sink-slide",
+      "why": "match",
+      "bridge": "The previous handoff resolves into controls and technology designed to",
+      "anchor_word_idx": 2006,
+      "caption": "controls and technology designed to help detect smuggling He also keeps",
+      "paragraph": 16,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0107",
+      "start": 699.56,
+      "end": 709.62,
+      "base": "explainer",
+      "type": "policy-mechanism",
+      "assets": [],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into that America should sell more",
+      "anchor_word_idx": 2018,
+      "caption": "that America should sell more chips abroad saying restrictions only help",
+      "paragraph": 16,
+      "scene": "S025"
+    },
+    {
+      "id": "H0108",
+      "start": 709.62,
+      "end": 716.28,
+      "base": "still",
+      "type": "committee-proof",
+      "assets": [
+        "A0022"
+      ],
+      "transition_in": "committee-door",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into the political spectrum see it",
+      "anchor_word_idx": 2044,
+      "caption": "the political spectrum see it very differently and say tighter controls",
+      "paragraph": 16,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "hinged_document_turn"
+    },
+    {
+      "id": "H0109",
+      "start": 716.28,
+      "end": 721.7,
+      "base": "video",
+      "type": "route-explanation",
+      "assets": [
+        "A0066"
+      ],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into is really at stake here",
+      "anchor_word_idx": 2061,
+      "caption": "is really at stake here It is bigger than one man's",
+      "paragraph": 17,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0110",
+      "start": 721.7,
+      "end": 731.5,
+      "base": "explainer",
+      "type": "authority-handoff",
+      "assets": [],
+      "transition_in": "market-ticker-push",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into Those chips are the engine",
+      "anchor_word_idx": 2077,
+      "caption": "Those chips are the engine room of the AI race Who",
+      "paragraph": 17,
+      "scene": "S026"
+    },
+    {
+      "id": "H0111",
+      "start": 731.5,
+      "end": 736.56,
+      "base": "video",
+      "type": "memory-gap",
+      "assets": [
+        "A0067"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into technology And if you use",
+      "anchor_word_idx": 2112,
+      "caption": "technology And if you use AI today to write to code",
+      "paragraph": 17,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0112",
+      "start": 736.56,
+      "end": 749.26,
+      "base": "explainer",
+      "type": "closing-callback",
+      "assets": [],
+      "transition_in": "paper-crease",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into videos to talk to a",
+      "anchor_word_idx": 2125,
+      "caption": "videos to talk to a chatbot at two in the morning",
+      "paragraph": 17,
+      "scene": "S027"
+    },
+    {
+      "id": "H0113",
+      "start": 749.26,
+      "end": 756.2,
+      "base": "still",
+      "type": "cold-open-proof",
+      "assets": [
+        "A0023"
+      ],
+      "transition_in": "cut",
+      "why": "cause_effect",
+      "bridge": "The previous handoff resolves into am recording this on December",
+      "anchor_word_idx": 2163,
+      "caption": "am recording this on December third the Senate hearing is scheduled",
+      "paragraph": 18,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "foreground_parallax"
+    },
+    {
+      "id": "H0114",
+      "start": 756.2,
+      "end": 761.52,
+      "base": "video",
+      "type": "kinetic-evidence",
+      "assets": [
+        "A0068"
+      ],
+      "transition_in": "server-rack-travel",
+      "why": "zoom_context",
+      "bridge": "The previous handoff resolves into Check the pinned comment for",
+      "anchor_word_idx": 2187,
+      "caption": "Check the pinned comment for updates The Justice Department is still",
+      "paragraph": 18,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0115",
+      "start": 761.52,
+      "end": 766.94,
+      "base": "video",
+      "type": "portrait-context",
+      "assets": [
+        "A0069"
+      ],
+      "transition_in": "cut",
+      "why": "proof",
+      "bridge": "The previous handoff resolves into own board investigation is supposed",
+      "anchor_word_idx": 2200,
+      "caption": "own board investigation is supposed to go to its conclusion Commerce",
+      "paragraph": 18,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0116",
+      "start": 766.94,
+      "end": 780.64,
+      "base": "explainer",
+      "type": "hardware-detail",
+      "assets": [],
+      "transition_in": "vote-ring-collapse",
+      "why": "match",
+      "bridge": "The previous handoff resolves into also expected to face questions",
+      "anchor_word_idx": 2215,
+      "caption": "also expected to face questions in the coming days The truth",
+      "paragraph": 18,
+      "scene": "S028"
+    },
+    {
+      "id": "H0117",
+      "start": 780.64,
+      "end": 787.36,
+      "base": "still",
+      "type": "headline-reveal",
+      "assets": [
+        "A0024"
+      ],
+      "transition_in": "cut",
+      "why": "beat",
+      "bridge": "The previous handoff resolves into What we do know is",
+      "anchor_word_idx": 2257,
+      "caption": "What we do know is that powerful people are saying very",
+      "paragraph": 18,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "center_to_detail"
+    },
+    {
+      "id": "H0118",
+      "start": 787.36,
+      "end": 792.64,
+      "base": "video",
+      "type": "market-reaction",
+      "assets": [
+        "A0070"
+      ],
+      "transition_in": "map-route-carry",
+      "why": "emphasis",
+      "bridge": "The previous handoff resolves into are not going away So",
+      "anchor_word_idx": 2280,
+      "caption": "are not going away So here is my question for you",
+      "paragraph": 18,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0119",
+      "start": 792.64,
+      "end": 798.0,
+      "base": "video",
+      "type": "timeline-beat",
+      "assets": [
+        "A0071"
+      ],
+      "transition_in": "cut",
+      "why": "topic_shift",
+      "bridge": "The previous handoff resolves into answers Was the board right",
+      "anchor_word_idx": 2298,
+      "caption": "answers Was the board right to bring Huang back or should",
+      "paragraph": 19,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0120",
+      "start": 798.0,
+      "end": 804.9,
+      "base": "still",
+      "type": "relationship-context",
+      "assets": [
+        "A0025"
+      ],
+      "transition_in": "evidence-window",
+      "why": "callback",
+      "bridge": "The previous handoff resolves into billions of dollars of chips",
+      "anchor_word_idx": 2315,
+      "caption": "billions of dollars of chips went be out of a job",
+      "paragraph": 19,
+      "display_width_px": 1760,
+      "zoom_max": 1.04,
+      "motion": "measured_push_in"
+    },
+    {
+      "id": "H0121",
+      "start": 804.9,
+      "end": 810.26,
+      "base": "video",
+      "type": "policy-mechanism",
+      "assets": [
+        "A0072"
+      ],
+      "transition_in": "cut",
+      "why": "reveal",
+      "bridge": "The previous handoff resolves into bring a receipt The best",
+      "anchor_word_idx": 2343,
+      "caption": "bring a receipt The best argument gets pinned and the funniest",
+      "paragraph": 19,
+      "display_width_px": 1760,
+      "zoom_max": 1.04
+    },
+    {
+      "id": "H0122",
+      "start": 810.26,
+      "end": 839.83,
+      "base": "explainer",
+      "type": "committee-proof",
+      "assets": [],
+      "transition_in": "aperture-pass",
+      "why": "contrast",
+      "bridge": "The previous handoff resolves into is nonrefundable If this video",
+      "anchor_word_idx": 2360,
+      "caption": "is nonrefundable If this video made you rethink what you thought",
+      "paragraph": 19,
+      "scene": "S029"
+    }
+  ]
+}

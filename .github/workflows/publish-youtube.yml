@@ -40,6 +40,16 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
 
+      - name: Match the video filename to the YouTube title
+        shell: bash
+        run: |
+          set -euo pipefail
+          video="$(find delivery -type f -name '*.mp4' -print -quit)"
+          title="$(jq -r '.title' "films/${{ inputs.film }}/packaging/youtube-metadata.json")"
+          test -n "${video}"
+          test -n "${title}"
+          mv "${video}" "delivery/${title}.mp4"
+
       - name: Verify final master
         run: |
           set -euo pipefail
@@ -49,6 +59,7 @@ jobs:
             --video "${video}" \
             --report "delivery/master-qa.json" \
             --frames-dir "delivery/qa-frames" \
+            --words "films/${{ inputs.film }}/work/${{ inputs.film }}/words.json" \
             --expected-duration "$(jq -r '.expected_frames / 30' "films/${{ inputs.film }}/render-config.json")"
 
       - name: Upload master QA

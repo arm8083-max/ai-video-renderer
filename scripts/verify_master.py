@@ -16,6 +16,7 @@ def main() -> None:
     parser.add_argument("--video", type=Path, required=True)
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--frames-dir", type=Path, required=True)
+    parser.add_argument("--words", type=Path)
     parser.add_argument("--expected-duration", type=float, required=True)
     args = parser.parse_args()
 
@@ -110,18 +111,61 @@ def main() -> None:
         if frame.returncode:
             raise RuntimeError(frame.stderr)
 
+    anchors = []
+    if args.words:
+        words_payload = json.loads(args.words.read_text(encoding="utf-8"))
+        words = words_payload["words"]
+        for anchor_number in range(20):
+            word_index = round((len(words) - 1) * anchor_number / 19)
+            word = words[word_index]
+            timestamp = min(float(word["start"]) + 0.08, duration - 0.08)
+            frame_path = args.frames_dir / (
+                f"anchor-{anchor_number + 1:02d}-{word_index:04d}-{timestamp:08.3f}s.jpg"
+            )
+            frame = run(
+                [
+                    "ffmpeg",
+                    "-v",
+                    "error",
+                    "-ss",
+                    str(timestamp),
+                    "-i",
+                    str(args.video),
+                    "-frames:v",
+                    "1",
+                    "-q:v",
+                    "2",
+                    str(frame_path),
+                    "-y",
+                ]
+            )
+            if frame.returncode:
+                raise RuntimeError(frame.stderr)
+            anchors.append(
+                {
+                    "number": anchor_number + 1,
+                    "word_index": word_index,
+                    "word": word["word"],
+                    "timestamp": timestamp,
+                    "frame": str(frame_path),
+                }
+            )
+
     black_events = [line.strip() for line in black.stderr.splitlines() if "black_start:" in line]
     freeze_events = [line.strip() for line in freeze.stderr.splitlines() if "freeze_" in line]
     integrated = float(loudness_data.get("input_i", -99))
+    true_peak = float(loudness_data.get("input_tp", 99))
     checks = {
         "full_decode_clean": decode.returncode == 0 and not decode.stderr.strip(),
         "resolution_1920x1080": (video_stream.get("width"), video_stream.get("height")) == (1920, 1080),
         "frame_rate_30": abs(fps - 30.0) < 0.001,
-        "duration_expected": abs(duration - args.expected_duration) <= 0.5,
+        "duration_expected": abs(duration - args.expected_duration) <= 0.05,
         "h264_video": video_stream.get("codec_name") == "h264",
         "aac_audio": audio_stream.get("codec_name") == "aac",
-        "integrated_loudness_near_minus_14": -15.5 <= integrated <= -12.5,
+        "integrated_loudness_near_minus_14": -15.0 <= integrated <= -13.0,
+        "true_peak_at_or_below_minus_1_dbtp": true_peak <= -1.0,
         "no_long_black_events": not black_events,
+        "no_three_second_freeze_events": not freeze_events,
     }
     report = {
         "video": str(args.video),
@@ -131,6 +175,7 @@ def main() -> None:
         "loudness": loudness_data,
         "black_events": black_events,
         "freeze_events_for_manual_review": freeze_events,
+        "word_timing_anchors": anchors,
         "sample_frames": [str(path) for path in sorted(args.frames_dir.glob("*.jpg"))],
         "checks": checks,
     }

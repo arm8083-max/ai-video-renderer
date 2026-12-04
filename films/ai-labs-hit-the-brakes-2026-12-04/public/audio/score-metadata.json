@@ -1,0 +1,438 @@
+{
+  "title": "The Braked Research Strip — Original Score",
+  "creator": "OpenAI Codex production system",
+  "source": "original procedural synthesis; no sampled or third-party audio",
+  "sections": [
+    {
+      "start": 0.0,
+      "end": 158.0,
+      "bpm": 112.0,
+      "name": "Forward pressure"
+    },
+    {
+      "start": 158.0,
+      "end": 410.0,
+      "bpm": 94.0,
+      "name": "Measured inquiry"
+    },
+    {
+      "start": 410.0,
+      "end": 692.0,
+      "bpm": 102.0,
+      "name": "Systems under strain"
+    },
+    {
+      "start": 692.0,
+      "end": 903.686,
+      "bpm": 88.0,
+      "name": "Mechanical resolution"
+    }
+  ],
+  "sfx_events": [
+    {
+      "time": 10.7,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 002 into the next spoken claim."
+    },
+    {
+      "time": 58.0,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 008 into the next spoken claim."
+    },
+    {
+      "time": 121.32,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 017 into the next spoken claim."
+    },
+    {
+      "time": 182.7,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 025 into the next spoken claim."
+    },
+    {
+      "time": 239.16,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 033 into the next spoken claim."
+    },
+    {
+      "time": 305.76,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 042 into the next spoken claim."
+    },
+    {
+      "time": 353.8,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 048 into the next spoken claim."
+    },
+    {
+      "time": 417.48,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 057 into the next spoken claim."
+    },
+    {
+      "time": 476.14,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 065 into the next spoken claim."
+    },
+    {
+      "time": 532.06,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 073 into the next spoken claim."
+    },
+    {
+      "time": 595.54,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 082 into the next spoken claim."
+    },
+    {
+      "time": 642.82,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 088 into the next spoken claim."
+    },
+    {
+      "time": 707.9,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 097 into the next spoken claim."
+    },
+    {
+      "time": 753.66,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 105 into the next spoken claim."
+    },
+    {
+      "time": 826.82,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 113 into the next spoken claim."
+    },
+    {
+      "time": 891.76,
+      "type": "paper-whoosh",
+      "reason": "The moving research strip carries the active evidence from shot 122 into the next spoken claim."
+    },
+    {
+      "time": 27.38,
+      "type": "mechanical-click",
+      "reason": "S001"
+    },
+    {
+      "time": 28.78,
+      "type": "soft-tick",
+      "reason": "dual_brake-event-2"
+    },
+    {
+      "time": 36.64,
+      "type": "soft-tick",
+      "reason": "dual_brake-event-7"
+    },
+    {
+      "time": 44.24,
+      "type": "soft-tick",
+      "reason": "dual_brake-event-12"
+    },
+    {
+      "time": 84.44,
+      "type": "mechanical-click",
+      "reason": "S002"
+    },
+    {
+      "time": 85.68,
+      "type": "soft-tick",
+      "reason": "race_and_brake-event-2"
+    },
+    {
+      "time": 93.72,
+      "type": "soft-tick",
+      "reason": "race_and_brake-event-7"
+    },
+    {
+      "time": 100.82,
+      "type": "soft-tick",
+      "reason": "race_and_brake-event-12"
+    },
+    {
+      "time": 145.24,
+      "type": "mechanical-click",
+      "reason": "S003"
+    },
+    {
+      "time": 146.86,
+      "type": "soft-tick",
+      "reason": "six_week_delay-event-2"
+    },
+    {
+      "time": 154.56,
+      "type": "soft-tick",
+      "reason": "six_week_delay-event-7"
+    },
+    {
+      "time": 162.16,
+      "type": "soft-tick",
+      "reason": "six_week_delay-event-12"
+    },
+    {
+      "time": 199.26,
+      "type": "mechanical-click",
+      "reason": "S004"
+    },
+    {
+      "time": 200.54,
+      "type": "soft-tick",
+      "reason": "two_thresholds-event-2"
+    },
+    {
+      "time": 207.68,
+      "type": "soft-tick",
+      "reason": "two_thresholds-event-7"
+    },
+    {
+      "time": 215.26,
+      "type": "soft-tick",
+      "reason": "two_thresholds-event-12"
+    },
+    {
+      "time": 268.82,
+      "type": "mechanical-click",
+      "reason": "S005"
+    },
+    {
+      "time": 270.92,
+      "type": "soft-tick",
+      "reason": "split_token-event-2"
+    },
+    {
+      "time": 277.9,
+      "type": "soft-tick",
+      "reason": "split_token-event-7"
+    },
+    {
+      "time": 285.5,
+      "type": "soft-tick",
+      "reason": "split_token-event-12"
+    },
+    {
+      "time": 335.38,
+      "type": "mechanical-click",
+      "reason": "S006"
+    },
+    {
+      "time": 337.42,
+      "type": "soft-tick",
+      "reason": "sentence_consequence-event-2"
+    },
+    {
+      "time": 344.34,
+      "type": "soft-tick",
+      "reason": "sentence_consequence-event-7"
+    },
+    {
+      "time": 351.94,
+      "type": "soft-tick",
+      "reason": "sentence_consequence-event-12"
+    },
+    {
+      "time": 377.38,
+      "type": "mechanical-click",
+      "reason": "S007"
+    },
+    {
+      "time": 378.98,
+      "type": "soft-tick",
+      "reason": "stock_mechanics-event-2"
+    },
+    {
+      "time": 386.48,
+      "type": "soft-tick",
+      "reason": "stock_mechanics-event-7"
+    },
+    {
+      "time": 394.08,
+      "type": "soft-tick",
+      "reason": "stock_mechanics-event-12"
+    },
+    {
+      "time": 451.0,
+      "type": "mechanical-click",
+      "reason": "S008"
+    },
+    {
+      "time": 452.42,
+      "type": "soft-tick",
+      "reason": "four_fears-event-2"
+    },
+    {
+      "time": 460.74,
+      "type": "soft-tick",
+      "reason": "four_fears-event-7"
+    },
+    {
+      "time": 467.74,
+      "type": "soft-tick",
+      "reason": "four_fears-event-12"
+    },
+    {
+      "time": 513.32,
+      "type": "mechanical-click",
+      "reason": "S009"
+    },
+    {
+      "time": 514.74,
+      "type": "soft-tick",
+      "reason": "recursive_loop-event-2"
+    },
+    {
+      "time": 522.42,
+      "type": "soft-tick",
+      "reason": "recursive_loop-event-7"
+    },
+    {
+      "time": 530.2,
+      "type": "soft-tick",
+      "reason": "recursive_loop-event-12"
+    },
+    {
+      "time": 560.04,
+      "type": "mechanical-click",
+      "reason": "S010"
+    },
+    {
+      "time": 561.66,
+      "type": "soft-tick",
+      "reason": "trust_reservoir-event-2"
+    },
+    {
+      "time": 569.38,
+      "type": "soft-tick",
+      "reason": "trust_reservoir-event-7"
+    },
+    {
+      "time": 577.16,
+      "type": "soft-tick",
+      "reason": "trust_reservoir-event-12"
+    },
+    {
+      "time": 612.68,
+      "type": "mechanical-click",
+      "reason": "S011"
+    },
+    {
+      "time": 614.0,
+      "type": "soft-tick",
+      "reason": "security_maze-event-2"
+    },
+    {
+      "time": 621.02,
+      "type": "soft-tick",
+      "reason": "security_maze-event-7"
+    },
+    {
+      "time": 628.88,
+      "type": "soft-tick",
+      "reason": "security_maze-event-12"
+    },
+    {
+      "time": 677.38,
+      "type": "mechanical-click",
+      "reason": "S012"
+    },
+    {
+      "time": 679.0,
+      "type": "soft-tick",
+      "reason": "labor_levers-event-2"
+    },
+    {
+      "time": 686.12,
+      "type": "soft-tick",
+      "reason": "labor_levers-event-7"
+    },
+    {
+      "time": 694.0,
+      "type": "soft-tick",
+      "reason": "labor_levers-event-12"
+    },
+    {
+      "time": 753.66,
+      "type": "mechanical-click",
+      "reason": "S013"
+    },
+    {
+      "time": 755.02,
+      "type": "soft-tick",
+      "reason": "state_vs_lab-event-2"
+    },
+    {
+      "time": 762.88,
+      "type": "soft-tick",
+      "reason": "state_vs_lab-event-7"
+    },
+    {
+      "time": 770.24,
+      "type": "soft-tick",
+      "reason": "state_vs_lab-event-12"
+    },
+    {
+      "time": 785.0,
+      "type": "mechanical-click",
+      "reason": "S014"
+    },
+    {
+      "time": 786.48,
+      "type": "soft-tick",
+      "reason": "january_convergence-event-2"
+    },
+    {
+      "time": 794.19,
+      "type": "soft-tick",
+      "reason": "january_convergence-event-7"
+    },
+    {
+      "time": 801.56,
+      "type": "soft-tick",
+      "reason": "january_convergence-event-12"
+    },
+    {
+      "time": 860.1,
+      "type": "mechanical-click",
+      "reason": "S015"
+    },
+    {
+      "time": 861.34,
+      "type": "soft-tick",
+      "reason": "boring_brakes-event-2"
+    },
+    {
+      "time": 869.16,
+      "type": "soft-tick",
+      "reason": "boring_brakes-event-7"
+    },
+    {
+      "time": 876.0,
+      "type": "soft-tick",
+      "reason": "boring_brakes-event-12"
+    },
+    {
+      "time": 27.38,
+      "type": "deep-hit",
+      "reason": "major reveal"
+    },
+    {
+      "time": 268.82,
+      "type": "deep-hit",
+      "reason": "major reveal"
+    },
+    {
+      "time": 512.0,
+      "type": "deep-hit",
+      "reason": "major reveal"
+    },
+    {
+      "time": 785.0,
+      "type": "deep-hit",
+      "reason": "major reveal"
+    },
+    {
+      "time": 860.1,
+      "type": "deep-hit",
+      "reason": "major reveal"
+    }
+  ]
+}

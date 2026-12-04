@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "voice": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algenib",
+    "request_count": 3,
+    "logical_part_word_counts": [834, 821, 692],
+    "continuous_track": true,
+    "source_sha256": "1164e60dfd9a37332bf411f64b9522933a673ec996626434e32adb49f0475edc"
+  },
+  "mix": {
+    "integrated_lufs": -14.11,
+    "true_peak_dbtp": -1.02,
+    "loudness_range_lu": 5.5,
+    "narration_target_lufs": -16.0,
+    "music_target_lufs": -34.0,
+    "music_relative_level_db": -18.0,
+    "event_sfx_count": 81,
+    "ducking": "word-timed with additional dips before scene transitions"
+  },
+  "deliverable": {
+    "file": "public/audio/final-audio.m4a",
+    "codec": "AAC-LC 320 kbps stereo",
+    "sample_rate_hz": 48000,
+    "duration_seconds": 903.686083,
+    "sha256": "f55bebf37b8a6ac5b03406d47d61951a587e2f65f94a5733e89e472193c25418"
+  }
+}

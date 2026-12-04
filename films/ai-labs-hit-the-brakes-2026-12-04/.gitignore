@@ -1,0 +1,9 @@
+node_modules/
+out/
+rejected-assets/
+qa/animatic-fast.mp4
+qa/animatic-review.mp4
+public/assets/voice.wav
+public/audio/*.wav
+work/**/voice.wav
+

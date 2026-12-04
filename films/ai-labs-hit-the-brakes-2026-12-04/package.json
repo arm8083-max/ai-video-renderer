@@ -1,0 +1,23 @@
+{
+  "name": "ai-labs-hit-the-brakes-2026-12-04",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Main out/master.mp4",
+    "frame": "remotion still src/index.ts Main"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  }
+}

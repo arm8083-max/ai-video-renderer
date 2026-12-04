@@ -6,7 +6,7 @@
 
 Remotion рисует каждый кадр отдельно, и время в нём это только `useCurrentFrame()`. Поэтому **запрещено**: CSS transition, CSS animation и @keyframes, классы Tailwind `animate-*` и `transition-*`, framer-motion, `setTimeout`, `requestAnimationFrame`, `Date.now()`, `Math.random()` без seed (используй `random("seed")` из remotion).
 
-Библиотеки, которые анимируют сами по реальному времени (Recharts, Magic UI, Aceternity UI, анимации React Flow), без переделки в рендере дают дёрганое или пустое видео. Их встроенные анимации выключай, а значения веди от `frame`. Tailwind используй только для раскладки и типографики, lucide-react только если иконка имеет смысл в сцене (не для украшения).
+Библиотеки, которые анимируют сами по реальному времени (Recharts, Magic UI, Aceternity UI, анимации React Flow), без переделки в рендере дают дёрганое или пустое видео. Их встроенные анимации выключай, а значения веди от `frame`. Tailwind используй только для раскладки и типографики. Иконки (lucide-react и подобные) в сценах запрещены: вместо них реальные вырезки и нарисованные объекты (docs/09).
 
 ## 2. Набор пакетов
 
@@ -25,7 +25,8 @@ Remotion рисует каждый кадр отдельно, и время в �
 | `d3-scale`, `d3-shape`, `d3-geo`, `d3-hierarchy`, `topojson-client`, `world-atlas` | геометрия графиков, карты, деревья, потоки |
 | `d3-force` | раскладка графов: **предрасчитай** фиксированное число тиков, чтобы раскладка была одинаковой в каждом кадре |
 | `roughjs` | эффект рисунка от руки, использовать только если подходит выбранному материалу (блокнот исследователя) |
-| `@xyflow/react` | только как помощник раскладки узлов; анимацию и камеру пиши сам |
+
+В сцене разрешены импорты только из: react, remotion, three и react-three-fiber, d3-модулей, topojson, world-atlas, roughjs, пакетов `@remotion/*`, а из kit только tokens, words и атомы из docs/09, раздел 8.
 
 Установка: `npm i @remotion/paths @remotion/shapes @remotion/transitions @remotion/motion-blur @remotion/noise @remotion/three three @react-three/fiber @remotion/lottie @remotion/layout-utils @remotion/google-fonts @remotion/media-utils d3-scale d3-shape d3-geo d3-hierarchy d3-force topojson-client world-atlas`. Версии пакетов Remotion должны совпадать с версией `remotion`.
 
@@ -65,7 +66,7 @@ const cam = (x: number, y: number, s: number) =>
 ## 5. Графики и данные
 
 - Графики и диаграммы пиши как собственный SVG на d3-scale и d3-shape. Так они вписываются в дизайн-код (docs/07) и подчиняются покадровому времени.
-- Recharts допустим только для быстрых вещей с `isAnimationActive={false}` и значениями, зависящими от `frame`. Предпочитай собственный SVG.
+- Recharts, xyflow и UI-наборы в сценах запрещены (валидатор): они дают шаблонные графики.
 - Каждый график отвечает на вопрос, а не просто анимируется: выделена точка вывода, подписан смысл, указан источник (docs/03).
 
 ## 6. 3D

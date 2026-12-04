@@ -7,8 +7,9 @@
 ```
 AGENTS.md            docs/            tools/
 assets/              images, video, meme, manifest.json
-src/kit/             только примитивы: tokens.ts (docs/07), words.ts, Text, Line, Card, Mask, Counter, камера-рига
-src/scenes/<id>/     S###_имя.tsx, по одному файлу на объясняющую сцену
+src/kit/             tokens.ts (docs/07), words.ts, atoms/ (Text, Line, Ticks, Leader, Stamp, Cutout, Caliper, Counter, Mask, CameraRig, Paper, Grain; docs/09 раздел 8)
+src/scenes/<id>/     S###_имя.tsx, по одному файлу на автономную сцену
+src/overlays/<id>/   O####_имя.tsx, по одному файлу на оверлей (docs/09 раздел 5)
 work/<id>/           script_blocks.json, voice.wav, words.json, film.md, brief.md, scenes/NNN.md, timeline.json
 out/<id>/            рендеры, qa_report.md, sources.csv
 ```
@@ -37,16 +38,22 @@ out/<id>/            рендеры, qa_report.md, sources.csv
 {
   "fps": 30,
   "duration_sec": 1203.4,
-  "design": {"palette": "vermilion", "type_pair": "magazine", "texture": "paper",
-             "texture_secondary": "film", "signature": "marginalia", "ink_share": 0.65},
+  "design": {"palette": "vermilion", "type_pair": "magazine", "texture": "paper", "texture_secondary": "film",
+             "signature": "marginalia", "motion": "ink_draw", "ink_share": 0.65},
   "scenes": [
     {"id": "S012", "kind": "explainer", "file": "src/scenes/V01/S012_scale_chip.tsx",
      "start": 311.2, "end": 322.4, "type": "scale",
      "explains": "после сцены зритель поймёт, насколько мал транзистор",
-     "real_assets": ["A0042", "A0043"],
+     "concepts": ["непрерывный зум внутрь кристалла до одной точки", "сравнение транзистора с вещами на столе",
+                  "линейка масштаба, растущая от ногтя до атома"],
+     "chosen": 0, "constraint": "scale_shift", "real_assets": ["A0042", "A0043"],
      "bridge_in": "логотип на корпусе чипа продолжает предыдущий кадр",
      "bridge_out": "волос становится полом следующей сцены",
-     "fingerprint": {"layout": "...", "entry": "...", "camera": "...", "main_motion": "...", "metaphor": "..."},
+     "fingerprint": {"space": "strata", "data_repr": "scale_zoom", "camera": "zoom_chain", "reveal": "mask_wipe",
+                     "relation": "through", "metaphor": "чип проваливается сквозь слои"},
+     "plans": [{"t": 311.2, "camera": "push_in", "composition": "общий вид платы, чип в центре кадра"},
+               {"t": 314.9, "camera": "zoom_chain", "composition": "вид внутри кристалла, сетка блоков"},
+               {"t": 318.6, "camera": "pull_out", "composition": "точка рядом с огромным волосом"}],
      "beats": [{"t": 311.2, "word_idx": 1120, "element": "chip-outline", "action": "highlight"}]}
   ],
   "shots": [
@@ -55,22 +62,30 @@ out/<id>/            рендеры, qa_report.md, sources.csv
      "why": "zoom_context", "bridge": "общий объект: чип", "anchor_word_idx": 1120},
     {"id": "H0101", "start": 322.4, "end": 329.4, "base": "video", "type": "media+annotation",
      "assets": ["A0101"], "display_width_px": 1920, "zoom_max": 1.05, "transition_in": "cut",
-     "why": "proof", "bridge": "документ подтверждает цифру из сцены", "anchor_word_idx": 1190},
+     "why": "proof", "bridge": "документ подтверждает цифру из сцены", "anchor_word_idx": 1190,
+     "overlay": {"id": "O0101", "file": "src/overlays/V01/O0101_die_width.tsx", "ops": ["measure", "compare_known"],
+                 "explains": "кристалл по ширине как ноготь большого пальца",
+                 "beats": [{"t": 322.7, "word_idx": 1192, "element": "caliper", "action": "draw"},
+                           {"t": 325.0, "word_idx": 1198, "element": "nail", "action": "enter"}],
+                 "fingerprint": {"layout": "линейка вдоль нижней грани", "entry": "рисование пером",
+                                 "reveal": "маска по контуру", "motion": "оседание", "form": "размерная линия"}}},
     {"id": "H0102", "start": 329.4, "end": 334.0, "base": "still", "type": "browser-frame",
      "assets": ["A0102"], "display_width_px": 1600, "zoom_max": 1.08, "motion": "path_A_to_B",
-     "transition_in": "match-cut", "why": "match", "bridge": "рамка совпадает по положению", "anchor_word_idx": 1210}
+     "transition_in": "match-cut", "why": "match", "bridge": "рамка совпадает по положению", "anchor_word_idx": 1210,
+     "overlay": null}
   ]
 }
-```
 
 Поля:
-- `design`: дизайн-набор ролика (docs/07). Палитра, пара шрифтов и материал берутся из разрешённых списков.
+- `design`: дизайн-набор ролика (docs/07). Палитра, пара шрифтов, материал и сигнатура движения берутся из разрешённых списков.
 - `base`: video, still, screen (скриншот), explainer (Remotion-сцена), meme, generated.
-- Для still и screen обязательно `motion` (раздел «движение» в docs/02).
+- Для still и screen обязательно `motion` (docs/02, раздел 8).
 - Для video, still, screen обязательны `display_width_px` и `zoom_max` (проверка разрешения).
+- `overlay` у шотов video, still, screen: оверлей-инфографика (файл, `ops`, `explains`, `beats`, `fingerprint`; docs/09, раздел 5). Оверлеи покрывают не менее 70% времени таких шотов, у остальных `null`. Каждый оверлей это отдельный файл.
+- Автономная сцена: `concepts` (три разные концепции), `chosen` (номер выбранной), `constraint` (творческое ограничение), `fingerprint` (пять осей и метафора), `plans` (внутренние планы от 12 секунд) и `beats` (docs/09, разделы 2 и 6).
 - `transition_in`: cut или название спроектированного перехода.
 - `why` и `bridge` обязательны у каждого шота, кроме первого (docs/02, раздел 3).
-- `anchor_word_idx`: слово озвучки, к которому привязан шот. Начало шота лежит от 0,30 с до слова и до 0,15 с после него.
+- `anchor_word_idx`: слово озвучки, к которому привязан шот. Начало шота лежит от 0,30 с до слова и до 0,15 с после него. Так же проверяются биты сцен и оверлеев.
 - `callback: true` только у осознанного возврата к кадру.
 
 ## 4. Порядок работы
@@ -78,7 +93,7 @@ out/<id>/            рендеры, qa_report.md, sources.csv
 1. Озвучка, words.json.
 2. film.md и brief.md (docs/02), выбор дизайн-набора (docs/07).
 3. Ассеты (docs/01), gate A.
-4. Записки всех сцен work/<id>/scenes/NNN.md (docs/03).
+4. Записки всех сцен work/<id>/scenes/NNN.md (docs/03, docs/09): три концепции, ограничение, оси, внутренние планы, оверлеи для кадров с видео и фото.
 5. timeline.json, gate B. Рендерить и писать код сцен можно только после зелёного результата.
 6. Код сцен **по одной, по главам** (инструменты и ловушки: docs/08). Перед каждой сценой открывай только её записку и краткое описание предыдущей. Код других сцен не открывай и не копируй. Использовать только примитивы из kit.
 7. После каждой главы: черновой рендер (960×540), контактный лист, просмотр по docs/02 раздел 10, исправление.

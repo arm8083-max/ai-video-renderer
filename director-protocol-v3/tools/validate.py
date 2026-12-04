@@ -23,11 +23,11 @@ CFG = dict(
     SCREEN_MIN=3.0, SCREEN_MAX=8.0,
     MEME_MIN=1.0, MEME_MAX=4.0,
     EXPL_MIN=8.0, EXPL_MAX=30.0,
-    VIDEO_SHARE_MIN=0.30,
-    STILL_SHARE_MIN=0.10, STILL_SHARE_MAX=0.30,
-    EXPL_SHARE_MIN=0.30, EXPL_SHARE_MAX=0.40,
+    VIDEO_SHARE_MIN=0.35,
+    STILL_SHARE_MIN=0.25, STILL_SHARE_MAX=0.35,
+    EXPL_SHARE_MIN=0.25, EXPL_SHARE_MAX=0.35,
     MEME_SHARE_MAX=0.04, GEN_SHARE_MAX=0.05,
-    REAL_ON_SCREEN_MIN=0.60,
+    REAL_ON_SCREEN_MIN=0.65,
     MAX_VIDEO_GAP=60.0, HOOK_SEC=40.0, HOOK_VIDEOS_MIN=4,
     MAX_STILLS_IN_ROW=3, MAX_EXPL_SCENES_IN_ROW=2,
     CALLBACK_GAP=180.0, PHASH_NEAR=6,
@@ -37,8 +37,11 @@ CFG = dict(
     TRANSITION_TYPES_MIN=8, TRANSITION_TYPES_MIN_LONG=10, LONG_SEC=1500,
     SHOT_TYPES_MIN=12, SHOT_TYPES_MIN_SHORT=8,
     BEATS_MIN=4, BEAT_MAX_GAP=3.0,
-    FINGERPRINT_SAME_NEIGHBOR=3, FINGERPRINT_SAME_ANY=4,
-    SCENE_CODE_JACCARD_MAX=0.60,
+    FINGERPRINT_SAME_NEIGHBOR=3, FINGERPRINT_SAME_ANY=5,
+    SCENE_CODE_JACCARD_MAX=0.60, STRUCT_JACCARD_MAX=0.70,
+    OVERLAY_TIME_MIN=0.70, OVERLAY_OPS_MIN=14, OVERLAY_OP_MAX_SHARE=0.15, OVERLAY_COMBO_WINDOW=8, OVERLAY_FP_SAME_MAX=2,
+    PLAN_LONG_SEC=12.0, PLAN_SEC_EACH=8.0, PLAN_MIN=3,
+    AXIS_MAX_SHARE=0.15, AXIS_MAX_SHARE_RELATION=0.25,
     SYNC_EARLY=0.30, SYNC_LATE=0.15,
     SHARP_MIN_IMG=30.0, SHARP_MIN_VID=20.0, BPP_MIN=0.7,
     VIDEO_MBPS_MIN=3.5, VIDEO_MIN_HEIGHT=1080, VIDEO_ZOOM_TOL=0.92,
@@ -47,7 +50,39 @@ CFG = dict(
 BASES = {"video", "still", "screen", "explainer", "meme", "generated"}
 WHY = {"reveal", "contrast", "cause_effect", "zoom_context", "proof",
        "match", "beat", "emphasis", "topic_shift", "callback"}
-FP_FIELDS = ("layout", "entry", "camera", "main_motion", "metaphor")
+AXES = {
+    "space": {"board", "diorama", "map", "strip", "strata", "wall", "orbit", "shaft", "flatlay", "device", "page", "void"},
+    "data_repr": {"length", "area", "height_tower", "dot_density", "map_distance", "brightness", "object_count",
+                  "time_ribbon", "scale_zoom", "weight_physics", "fill_level", "branch_tree", "flow_width", "ranking_podium"},
+    "camera": {"static_accent", "orbit", "fly_along", "zoom_chain", "rack_focus", "handheld", "topdown_glide",
+               "parallax_drift", "push_pull", "whip"},
+    "reveal": {"draw_on", "mask_wipe", "grow_from_point", "page_turn", "disassemble", "drop_settle", "stamp_print",
+               "develop", "cutaway", "peel", "unfold", "pin_to_board"},
+    "relation": {"over", "inside", "instead", "around", "through", "behind", "freeze_annotate", "none"},
+}
+FP_FIELDS = tuple(AXES) + ("metaphor",)
+OPS = {"lens", "measure", "ghost", "liftout", "compare_known", "tether", "dim_focus", "path_trace", "inset_map",
+       "time_strip", "before_after", "counter_in_world", "stack_sort", "flow_density", "morph_shape", "gauge",
+       "bar_physical", "cutaway", "label_stamp", "redact_reveal", "split_media", "grow_from_point",
+       "annotation_chain", "scale_ladder", "parallax_text", "ghost_trail", "freeze_annotate", "highlight_marker",
+       "bracket_group"}
+OV_FP = ("layout", "entry", "reveal", "motion", "form")
+CONSTRAINTS = {"one_line", "physical_model", "camera_never_stops", "one_color_vs_all", "depth_layers", "minimal_text",
+               "scale_shift", "cutaway", "assembly", "map_world", "tabletop", "stage", "split_time",
+               "particles_as_data", "typographic_architecture", "ink_drawing"}
+MOTIONS = {"ink_draw", "paper_mech", "optics", "instruments", "letterpress", "tabletop"}
+# Единственные модули kit, которые можно импортировать в сцену. Любой другой общий компонент запрещён.
+ATOMS = {"Text", "Line", "Ticks", "Leader", "Stamp", "Cutout", "Caliper", "Counter", "Mask", "CameraRig", "Paper", "Grain"}
+ALLOWED_KIT = {"tokens", "words"} | ATOMS
+ALLOWED_PKG = re.compile(r"^(react|remotion|three(/[\w./-]+)?|d3-[a-z-]+|topojson-client|world-atlas|roughjs|@remotion/[a-z-]+(/[a-z-]+)?|@react-three/(fiber|drei))$")
+BAD_IMPORT_NAME = re.compile(r"(Chart|Infographic|StatCard|NodeGraph|Timeline|InfoCard|Template|Dashboard)", re.I)
+KEEP = set("""const let var return if else for while map filter reduce function export default import from as new true false null
+undefined spring interpolate useCurrentFrame useVideoConfig Easing bezier AbsoluteFill Img OffthreadVideo Sequence Series
+staticFile random evolvePath getLength getPointAtLength noise2D noise3D svg g path circle rect line polyline polygon ellipse
+text tspan defs mask clipPath linearGradient radialGradient stop filter feTurbulence feDisplacementMap feGaussianBlur
+feColorMatrix use div span img video canvas style transform translate scale rotate opacity transformOrigin clamp
+extrapolateLeft extrapolateRight stroke strokeWidth strokeDasharray strokeDashoffset fill cx cy r x y width height d
+position absolute display flex ThreeCanvas mesh group camera Math sin cos PI abs min max round floor""".split())
 PALETTES = {"vermilion", "ultramarine", "saffron", "rose", "viridian"}
 TYPE_PAIRS = {"magazine", "instrument", "poster"}
 TEXTURES = {"paper", "riso", "film", "metal", "ceramic"}
@@ -86,6 +121,33 @@ def code_tokens(text):
     return re.findall(r"[A-Za-z_]\w*|[^\s\w]", text)
 
 
+def struct_tokens(text):
+    toks = code_tokens(text)
+    return [x if (x in KEEP or not re.match(r"[A-Za-z_]", x)) else "I" for x in toks]
+
+
+IMPORT_RE = re.compile(r"(?:import|export)\s[^;]*?from\s+[\"']([^\"']+)[\"']", re.S)
+NAMES_RE = re.compile(r"import\s*\{([^}]*)\}\s*from", re.S)
+
+
+def import_problems(text):
+    out = []
+    for m in IMPORT_RE.finditer(text):
+        mod = m.group(1)
+        if mod.startswith("."):
+            parts = mod.rstrip("/").split("/")
+            if "kit" in parts and parts[-1] in ALLOWED_KIT:
+                continue
+            out.append(f"импорт «{mod}»: из kit разрешены только {sorted(ALLOWED_KIT)}; чужие сцены и общие компоненты запрещены")
+        elif not ALLOWED_PKG.match(mod):
+            out.append(f"пакет «{mod}» не разрешён в сцене (recharts, xyflow, UI-наборы дают шаблонные графики)")
+    for m in NAMES_RE.finditer(text):
+        for name in re.split(r"[,\s]+", m.group(1)):
+            if name and BAD_IMPORT_NAME.search(name):
+                out.append(f"импорт компонента «{name}»: готовые графики и инфографики запрещены, рисуй под сцену")
+    return out
+
+
 def shingles(tokens, n=4):
     return {tuple(tokens[i:i + n]) for i in range(max(0, len(tokens) - n + 1))}
 
@@ -122,6 +184,8 @@ def main():
         bad(f"design.type_pair должна быть одной из {sorted(TYPE_PAIRS)}")
     if des.get("texture") not in TEXTURES:
         bad(f"design.texture должна быть одной из {sorted(TEXTURES)}")
+    if des.get("motion") not in MOTIONS:
+        bad(f"design.motion должна быть одной из {sorted(MOTIONS)}")
     if not des.get("signature"):
         bad("design.signature: укажи фирменный приём ролика")
     for pt in args.prev_timelines:
@@ -185,6 +249,54 @@ def main():
         bad(f"промежуток без видео {worst[0]:.0f} с начиная с {worst[1]:.0f} с, допустимо {C['MAX_VIDEO_GAP']:.0f}")
     if sum(1 for s in vids if s["start"] < C["HOOK_SEC"]) < C["HOOK_VIDEOS_MIN"]:
         bad(f"в первые {C['HOOK_SEC']:.0f} с меньше {C['HOOK_VIDEOS_MIN']} видеофрагментов")
+
+    # ---------- 4б. оверлеи: инфографика поверх видео и фото ----------
+    media = [s for s in shots if s.get("base") in ("video", "still", "screen")]
+    ovs = [(s, s["overlay"]) for s in media if s.get("overlay")]
+    if media:
+        t_media = sum(s["end"] - s["start"] for s in media)
+        t_ov = sum(s["end"] - s["start"] for s, _ in ovs)
+        if t_ov / t_media < C["OVERLAY_TIME_MIN"]:
+            bad(f"оверлеи покрывают {t_ov / t_media:.0%} времени видео и фото, нужно не менее {C['OVERLAY_TIME_MIN']:.0%}")
+        for oid, n in collections.Counter(ov.get("id") for _, ov in ovs).items():
+            if n > 1:
+                bad(f"оверлей {oid} используется {n} раза: каждый оверлей делается под свой кадр")
+        for s, ov in ovs:
+            d = s["end"] - s["start"]
+            ops = ov.get("ops", [])
+            if not (1 <= len(ops) <= 3) or any(o not in OPS for o in ops):
+                bad(f"{s['id']}: ops оверлея должны быть 1–3 из каталога docs/09 раздел 5.2 (сейчас {ops})")
+            ex = str(ov.get("explains", "")).strip()
+            if len(ex) < 20 or len(ex.split()) < 4:
+                bad(f"{s['id']}: explains оверлея должен объяснять, что зритель поймёт сверх картинки (не подпись)")
+            beats = ov.get("beats", [])
+            if len(beats) < max(2, int(d // 3)):
+                bad(f"{s['id']}: у оверлея {len(beats)} битов, нужно не менее {max(2, int(d // 3))}")
+            for b in beats:
+                if not isinstance(b.get("word_idx"), int) or not isinstance(b.get("t"), (int, float)) \
+                        or not b.get("element") or not b.get("action"):
+                    bad(f"{s['id']}: у каждого бита оверлея нужны t, word_idx, element, action")
+                    break
+            fpo = ov.get("fingerprint", {})
+            if any(not fpo.get(k) for k in OV_FP):
+                bad(f"{s['id']}: заполни fingerprint оверлея {OV_FP}")
+        all_ops = [o for _, ov in ovs for o in ov.get("ops", [])]
+        if len(ovs) >= 30 and all_ops:
+            if len(set(all_ops)) < C["OVERLAY_OPS_MIN"]:
+                bad(f"разных операций оверлеев {len(set(all_ops))}, нужно не менее {C['OVERLAY_OPS_MIN']}")
+            top, cnt = collections.Counter(all_ops).most_common(1)[0]
+            if cnt / len(all_ops) > C["OVERLAY_OP_MAX_SHARE"]:
+                bad(f"операция «{top}» занимает {cnt / len(all_ops):.0%} применений, допустимо {C['OVERLAY_OP_MAX_SHARE']:.0%}")
+        combos = [tuple(sorted(ov.get("ops", []))) for _, ov in ovs]
+        for i in range(len(combos)):
+            if combos[i] in combos[max(0, i - C["OVERLAY_COMBO_WINDOW"]):i]:
+                bad(f"{ovs[i][0]['id']}: то же сочетание операций {list(combos[i])} уже было в пределах {C['OVERLAY_COMBO_WINDOW']} оверлеев")
+                break
+        for (s1, o1), (s2, o2) in zip(ovs, ovs[1:]):
+            same = sum(1 for k in OV_FP if o1.get("fingerprint", {}).get(k) == o2.get("fingerprint", {}).get(k))
+            if same > C["OVERLAY_FP_SAME_MAX"]:
+                bad(f"оверлеи {o1.get('id')} и {o2.get('id')} совпадают по {same} из 5 полей fingerprint (шаблон)")
+                break
 
     # ---------- 5. слайд-шоу и цепочки одинакового ----------
     still_like = [1 if s.get("base") in ("still", "screen") else 0 for s in shots]
@@ -343,10 +455,46 @@ def main():
                 if b - a > C["BEAT_MAX_GAP"]:
                     bad(f"сцена {sc['id']}: пауза {b - a:.1f} с без изменений на экране (допустимо {C['BEAT_MAX_GAP']})")
                     break
+        cs = sc.get("concepts", [])
+        if len(cs) != 3 or any(len(str(c).strip()) < 20 for c in cs) or len(set(map(str, cs))) < 3:
+            bad(f"сцена {sc['id']}: concepts должны быть тремя разными формулировками (каждая от 20 символов)")
+        if sc.get("chosen") not in (0, 1, 2):
+            bad(f"сцена {sc['id']}: chosen должен быть 0, 1 или 2")
+        if sc.get("constraint") not in CONSTRAINTS:
+            bad(f"сцена {sc['id']}: constraint должен быть одним из {sorted(CONSTRAINTS)}")
         fp = sc.get("fingerprint", {})
         if any(not fp.get(f) for f in FP_FIELDS):
             bad(f"сцена {sc['id']}: заполни fingerprint {FP_FIELDS}")
+        for ax, allowed in AXES.items():
+            v = str(fp.get(ax, ""))
+            if v and v not in allowed and not v.startswith("custom:"):
+                bad(f"сцена {sc['id']}: {ax}=«{v}» не из списка {sorted(allowed)} (свой вариант пиши как custom:...)")
+        if d >= C["PLAN_LONG_SEC"]:
+            plans = sc.get("plans", [])
+            need_p = max(C["PLAN_MIN"], math.ceil(d / C["PLAN_SEC_EACH"]))
+            if len(plans) < need_p:
+                bad(f"сцена {sc['id']}: {len(plans)} внутренних планов, нужно не менее {need_p} (камера, масштаб, композиция меняются внутри сцены)")
+            for a_, b_ in zip(plans, plans[1:]):
+                if a_.get("camera") == b_.get("camera") and a_.get("composition") == b_.get("composition"):
+                    bad(f"сцена {sc['id']}: два соседних плана одинаковые")
+                    break
+            for pl in plans:
+                if len(str(pl.get("composition", "")).strip()) < 12 or not pl.get("camera") or not isinstance(pl.get("t"), (int, float)):
+                    bad(f"сцена {sc['id']}: у плана нужны t, camera и composition (описание кадра)")
+                    break
+    if len(expl) >= 20:
+        for ax in AXES:
+            cnt_ax = collections.Counter(sc.get("fingerprint", {}).get(ax) for sc in expl)
+            lim = C["AXIS_MAX_SHARE_RELATION"] if ax == "relation" else C["AXIS_MAX_SHARE"]
+            val, n_ = cnt_ax.most_common(1)[0]
+            if n_ / len(expl) > lim:
+                bad(f"ось «{ax}»: вариант «{val}» в {n_ / len(expl):.0%} сцен, допустимо {lim:.0%} (одно и то же решение повторяется)")
     order = sorted(expl, key=lambda x: x["start"])
+    cons = [sc.get("constraint") for sc in order]
+    for i in range(len(cons)):
+        if cons[i] in cons[max(0, i - 4):i]:
+            bad(f"творческое ограничение «{cons[i]}» повторяется в пределах 5 сцен")
+            break
     for i, a in enumerate(order):
         for j in range(i + 1, len(order)):
             b = order[j]
@@ -357,28 +505,44 @@ def main():
             if same >= limit:
                 bad(f"сцены {a['id']} и {b['id']} совпадают по {same} из 5 полей fingerprint (шаблон)")
 
-    # ---------- 10. схожесть кода сцен ----------
-    sh = {}
-    for sc in expl:
-        p = os.path.join(args.root, sc.get("file", ""))
-        if not sc.get("file") or not os.path.exists(p):
-            bad(f"сцена {sc['id']}: файл сцены не найден ({sc.get('file')})")
+    # ---------- 10. код сцен и оверлеев ----------
+    units = [("сцена", sc["id"], sc.get("file", "")) for sc in expl]
+    for s, ov in ovs:
+        units.append(("оверлей", ov.get("id", s["id"]), ov.get("file", "")))
+    sh, st = {}, {}
+    for kind, uid, f in units:
+        p = os.path.join(args.root, f)
+        if not f or not os.path.exists(p):
+            bad(f"{kind} {uid}: файл не найден ({f})")
             continue
-        sh[sc["id"]] = shingles(code_tokens(open(p, encoding="utf-8").read()))
-    ids = list(sh)
-    for i in range(len(ids)):
-        for j in range(i + 1, len(ids)):
-            jac = jaccard(sh[ids[i]], sh[ids[j]])
+        src_text = open(p, encoding="utf-8").read()
+        for pr in import_problems(src_text):
+            bad(f"{kind} {uid}: {pr}")
+        sh[(kind, uid)] = shingles(code_tokens(src_text))
+        st[(kind, uid)] = shingles(struct_tokens(src_text), 8)
+    keys = list(sh)
+    for i in range(len(keys)):
+        for j in range(i + 1, len(keys)):
+            if keys[i][0] != keys[j][0]:
+                continue
+            a_, b_ = keys[i], keys[j]
+            jac = jaccard(sh[a_], sh[b_])
             if jac > C["SCENE_CODE_JACCARD_MAX"]:
-                bad(f"код сцен {ids[i]} и {ids[j]} похож на {jac:.0%}: это один шаблон с разными данными, перережиссируй")
+                bad(f"код {a_[0]} {a_[1]} и {b_[0]} {b_[1]} похож на {jac:.0%}: это один шаблон с разными данными, перережиссируй")
+            sj = jaccard(st[a_], st[b_])
+            if sj > C["STRUCT_JACCARD_MAX"]:
+                bad(f"структура {a_[0]} {a_[1]} и {b_[0]} {b_[1]} совпадает на {sj:.0%} (даже с другими именами и данными): это шаблон, перережиссируй")
     for d in args.prev_scenes:
         for fn in os.listdir(d) if os.path.isdir(d) else []:
             if fn.endswith((".tsx", ".ts", ".jsx", ".js")):
-                other = shingles(code_tokens(open(os.path.join(d, fn), encoding="utf-8").read()))
-                for sid, s1 in sh.items():
-                    jac = jaccard(s1, other)
-                    if jac > C["SCENE_CODE_JACCARD_MAX"]:
-                        bad(f"код сцены {sid} похож на {fn} из прошлого ролика на {jac:.0%}")
+                other_text = open(os.path.join(d, fn), encoding="utf-8").read()
+                other = shingles(code_tokens(other_text))
+                other_st = shingles(struct_tokens(other_text), 8)
+                for key in keys:
+                    if key[0] != "сцена":
+                        continue
+                    if jaccard(sh[key], other) > C["SCENE_CODE_JACCARD_MAX"] or jaccard(st[key], other_st) > C["STRUCT_JACCARD_MAX"]:
+                        bad(f"сцена {key[1]} похожа на {fn} из прошлого ролика")
 
     # ---------- 11. синхрон с озвучкой ----------
     if args.words:
@@ -396,6 +560,21 @@ def main():
             if not (-C["SYNC_EARLY"] <= delta <= C["SYNC_LATE"]):
                 bad(f"{s['id']}: рассинхрон {delta:+.2f} с относительно слова «{w[idx].get('word', '')}» "
                     f"(допустимо от -{C['SYNC_EARLY']} до +{C['SYNC_LATE']})")
+
+    # ---------- 11б. синхрон битов сцен и оверлеев ----------
+    if args.words:
+        def beat_check(label, beats):
+            for b in beats:
+                i = b.get("word_idx")
+                if isinstance(i, int) and 0 <= i < len(w) and isinstance(b.get("t"), (int, float)):
+                    dlt = b["t"] - w[i]["start"]
+                    if not (-C["SYNC_EARLY"] <= dlt <= C["SYNC_LATE"]):
+                        bad(f"{label}: бит «{b.get('element')}» рассинхрон {dlt:+.2f} с относительно слова «{w[i].get('word', '')}»")
+                        return
+        for sc in expl:
+            beat_check(f"сцена {sc['id']}", sc.get("beats", []))
+        for s, ov in ovs:
+            beat_check(f"оверлей {ov.get('id')}", ov.get("beats", []))
 
     # ---------- итог ----------
     summary = {k: round(v, 3) for k, v in share.items()}

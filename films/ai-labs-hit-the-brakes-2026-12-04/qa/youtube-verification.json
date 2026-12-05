@@ -1,0 +1,64 @@
+{
+  "video_id": "KcEdRs2hGB0",
+  "url": "https://www.youtube.com/watch?v=KcEdRs2hGB0",
+  "channel_id": "UCGkwLQSWnG93Uabny5qo3sA",
+  "channel_title": "AVERO 09",
+  "privacy_status": "private",
+  "contains_synthetic_media_requested": true,
+  "renamed_upload_file": "Anthropic and OpenAI Just Hit the Brakes \u2014 Here\u2019s Why.mp4",
+  "checks": {
+    "title_exact": true,
+    "description_exact": true,
+    "tags_exact": true,
+    "privacy_exact": true,
+    "not_made_for_kids": true,
+    "default_language_english": true,
+    "default_audio_language_english": true,
+    "thumbnail_present": true,
+    "english_captions_present": true,
+    "processing_succeeded": true
+  },
+  "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "processing_details": {
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "inProgress"
+  },
+  "content_details": {
+    "duration": "PT15M4S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular",
+    "hasCustomThumbnail": true
+  },
+  "caption_tracks": [
+    {
+      "videoId": "KcEdRs2hGB0",
+      "lastUpdated": "2026-12-05T06:55:05.774013Z",
+      "trackKind": "standard",
+      "language": "en",
+      "name": "English",
+      "audioTrackType": "unknown",
+      "isCC": false,
+      "isLarge": false,
+      "isEasyReader": false,
+      "isDraft": false,
+      "isAutoSynced": false,
+      "status": "serving"
+    }
+  ]
+}

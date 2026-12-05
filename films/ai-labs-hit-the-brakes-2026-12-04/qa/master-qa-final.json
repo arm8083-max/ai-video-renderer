@@ -1,0 +1,317 @@
+{
+  "video": "delivery/Anthropic and OpenAI Just Hit the Brakes \u2014 Here\u2019s Why.mp4",
+  "duration_seconds": 903.7,
+  "video_stream": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1080,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuv420p",
+    "level": 50,
+    "color_range": "tv",
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/90000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 81333000,
+    "duration": "903.700000",
+    "bit_rate": "4110811",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "27111",
+    "extradata_size": 51,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]"
+    }
+  },
+  "audio_stream": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bits_per_sample": 0,
+    "initial_padding": 0,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 43376640,
+    "duration": "903.680000",
+    "bit_rate": "193748",
+    "nb_frames": "42361",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler",
+      "vendor_id": "[0][0][0][0]"
+    }
+  },
+  "loudness": {
+    "input_i": "-14.15",
+    "input_tp": "-1.00",
+    "input_lra": "5.60",
+    "input_thresh": "-24.82",
+    "output_i": "-13.58",
+    "output_tp": "-1.00",
+    "output_lra": "5.20",
+    "output_thresh": "-24.24",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.42"
+  },
+  "black_events": [],
+  "freeze_events_for_manual_review": [],
+  "word_timing_anchors": [
+    {
+      "number": 1,
+      "word_index": 0,
+      "word": "Four",
+      "timestamp": 0.08,
+      "frame": "delivery/qa-frames/anchor-01-0000-0000.080s.jpg"
+    },
+    {
+      "number": 2,
+      "word_index": 123,
+      "word": "show",
+      "timestamp": 45.86,
+      "frame": "delivery/qa-frames/anchor-02-0123-0045.860s.jpg"
+    },
+    {
+      "number": 3,
+      "word_index": 247,
+      "word": "I",
+      "timestamp": 93.8,
+      "frame": "delivery/qa-frames/anchor-03-0247-0093.800s.jpg"
+    },
+    {
+      "number": 4,
+      "word_index": 370,
+      "word": "headline",
+      "timestamp": 137.28,
+      "frame": "delivery/qa-frames/anchor-04-0370-0137.280s.jpg"
+    },
+    {
+      "number": 5,
+      "word_index": 494,
+      "word": "With",
+      "timestamp": 183.06,
+      "frame": "delivery/qa-frames/anchor-05-0494-0183.060s.jpg"
+    },
+    {
+      "number": 6,
+      "word_index": 617,
+      "word": "recipe",
+      "timestamp": 228.0,
+      "frame": "delivery/qa-frames/anchor-06-0617-0228.000s.jpg"
+    },
+    {
+      "number": 7,
+      "word_index": 741,
+      "word": "he",
+      "timestamp": 277.44,
+      "frame": "delivery/qa-frames/anchor-07-0741-0277.440s.jpg"
+    },
+    {
+      "number": 8,
+      "word_index": 864,
+      "word": "Must",
+      "timestamp": 323.74,
+      "frame": "delivery/qa-frames/anchor-08-0864-0323.740s.jpg"
+    },
+    {
+      "number": 9,
+      "word_index": 988,
+      "word": "see",
+      "timestamp": 373.24,
+      "frame": "delivery/qa-frames/anchor-09-0988-0373.240s.jpg"
+    },
+    {
+      "number": 10,
+      "word_index": 1111,
+      "word": "regulator",
+      "timestamp": 418.53999999999996,
+      "frame": "delivery/qa-frames/anchor-10-1111-0418.540s.jpg"
+    },
+    {
+      "number": 11,
+      "word_index": 1235,
+      "word": "its",
+      "timestamp": 466.7,
+      "frame": "delivery/qa-frames/anchor-11-1235-0466.700s.jpg"
+    },
+    {
+      "number": 12,
+      "word_index": 1358,
+      "word": "first",
+      "timestamp": 518.5600000000001,
+      "frame": "delivery/qa-frames/anchor-12-1358-0518.560s.jpg"
+    },
+    {
+      "number": 13,
+      "word_index": 1482,
+      "word": "opposite",
+      "timestamp": 568.58,
+      "frame": "delivery/qa-frames/anchor-13-1482-0568.580s.jpg"
+    },
+    {
+      "number": 14,
+      "word_index": 1605,
+      "word": "MSCI",
+      "timestamp": 613.0600000000001,
+      "frame": "delivery/qa-frames/anchor-14-1605-0613.060s.jpg"
+    },
+    {
+      "number": 15,
+      "word_index": 1729,
+      "word": "someone",
+      "timestamp": 665.88,
+      "frame": "delivery/qa-frames/anchor-15-1729-0665.880s.jpg"
+    },
+    {
+      "number": 16,
+      "word_index": 1852,
+      "word": "suggests",
+      "timestamp": 715.22,
+      "frame": "delivery/qa-frames/anchor-16-1852-0715.220s.jpg"
+    },
+    {
+      "number": 17,
+      "word_index": 1976,
+      "word": "if",
+      "timestamp": 764.5200000000001,
+      "frame": "delivery/qa-frames/anchor-17-1976-0764.520s.jpg"
+    },
+    {
+      "number": 18,
+      "word_index": 2099,
+      "word": "in",
+      "timestamp": 812.26,
+      "frame": "delivery/qa-frames/anchor-18-2099-0812.260s.jpg"
+    },
+    {
+      "number": 19,
+      "word_index": 2223,
+      "word": "in",
+      "timestamp": 858.7800000000001,
+      "frame": "delivery/qa-frames/anchor-19-2223-0858.780s.jpg"
+    },
+    {
+      "number": 20,
+      "word_index": 2346,
+      "word": "watching",
+      "timestamp": 902.6600000000001,
+      "frame": "delivery/qa-frames/anchor-20-2346-0902.660s.jpg"
+    }
+  ],
+  "sample_frames": [
+    "delivery/qa-frames/anchor-01-0000-0000.080s.jpg",
+    "delivery/qa-frames/anchor-02-0123-0045.860s.jpg",
+    "delivery/qa-frames/anchor-03-0247-0093.800s.jpg",
+    "delivery/qa-frames/anchor-04-0370-0137.280s.jpg",
+    "delivery/qa-frames/anchor-05-0494-0183.060s.jpg",
+    "delivery/qa-frames/anchor-06-0617-0228.000s.jpg",
+    "delivery/qa-frames/anchor-07-0741-0277.440s.jpg",
+    "delivery/qa-frames/anchor-08-0864-0323.740s.jpg",
+    "delivery/qa-frames/anchor-09-0988-0373.240s.jpg",
+    "delivery/qa-frames/anchor-10-1111-0418.540s.jpg",
+    "delivery/qa-frames/anchor-11-1235-0466.700s.jpg",
+    "delivery/qa-frames/anchor-12-1358-0518.560s.jpg",
+    "delivery/qa-frames/anchor-13-1482-0568.580s.jpg",
+    "delivery/qa-frames/anchor-14-1605-0613.060s.jpg",
+    "delivery/qa-frames/anchor-15-1729-0665.880s.jpg",
+    "delivery/qa-frames/anchor-16-1852-0715.220s.jpg",
+    "delivery/qa-frames/anchor-17-1976-0764.520s.jpg",
+    "delivery/qa-frames/anchor-18-2099-0812.260s.jpg",
+    "delivery/qa-frames/anchor-19-2223-0858.780s.jpg",
+    "delivery/qa-frames/anchor-20-2346-0902.660s.jpg",
+    "delivery/qa-frames/frame-01-005s.jpg",
+    "delivery/qa-frames/frame-02-095s.jpg",
+    "delivery/qa-frames/frame-03-235s.jpg",
+    "delivery/qa-frames/frame-04-405s.jpg",
+    "delivery/qa-frames/frame-05-575s.jpg",
+    "delivery/qa-frames/frame-06-745s.jpg",
+    "delivery/qa-frames/frame-07-803s.jpg"
+  ],
+  "checks": {
+    "full_decode_clean": true,
+    "resolution_1920x1080": true,
+    "frame_rate_30": true,
+    "duration_expected": true,
+    "h264_video": true,
+    "aac_audio": true,
+    "integrated_loudness_near_minus_14": true,
+    "true_peak_at_or_below_minus_1_dbtp": true,
+    "no_long_black_events": true,
+    "no_three_second_freeze_events": true
+  }
+}

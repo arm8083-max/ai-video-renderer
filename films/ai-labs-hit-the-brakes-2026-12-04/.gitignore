@@ -6,4 +6,8 @@ qa/animatic-review.mp4
 public/assets/voice.wav
 public/audio/*.wav
 work/**/voice.wav
+delivery/
+delivery-reports/
+packaging/dario-source-frame.jpg
+packaging/thumbnail-final-real.png
 

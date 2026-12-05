@@ -53,7 +53,7 @@
 - Audience: not made for kids
 - Default language and default audio language: English
 - Synthetic-media disclosure: requested through the API
-- Custom thumbnail: present
+- Custom thumbnail: present; the named real person is shown with an authenticated CBS source frame rather than a generated likeness
 - English caption track: serving
 - YouTube processing: succeeded, HD
 

@@ -1,0 +1,46 @@
+{
+  "video_id": "KcEdRs2hGB0",
+  "url": "https://www.youtube.com/watch?v=KcEdRs2hGB0",
+  "thumbnail_file": "thumbnail-final.png",
+  "thumbnail_sha256": "8a3470a5d38600811bc9b8daad36a3323ce04bbb60546e54f9bc3cb7cc21d565",
+  "checks": {
+    "expected_channel": true,
+    "custom_thumbnail_response_present": true,
+    "thumbnail_sizes_present": true,
+    "video_remains_private": true,
+    "video_remains_processed": true
+  },
+  "thumbnail_api_response": {
+    "kind": "youtube#thumbnailSetResponse",
+    "etag": "w6FIxRfZOu5emkO2ujvAJzJgc00",
+    "items": [
+      {
+        "default": {
+          "url": "https://i9.ytimg.com/vi/KcEdRs2hGB0/default.jpg?sqp=CPDsztgG&rs=AOn4CLDS7iKDvjk9wGaaePqN2TCfK_NWXg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i9.ytimg.com/vi/KcEdRs2hGB0/mqdefault.jpg?sqp=CPDsztgG&rs=AOn4CLBhywPrXYFrvZ5a1eq7RC-fNzJ5WQ",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i9.ytimg.com/vi/KcEdRs2hGB0/hqdefault.jpg?sqp=CPDsztgG&rs=AOn4CLBRPOFfGyber0AQkAK52hSrj1MQ9A",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i9.ytimg.com/vi/KcEdRs2hGB0/sddefault.jpg?sqp=CPDsztgG&rs=AOn4CLAVEZ5qcSNHPZuuSAq-KEmgTq3rug",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i9.ytimg.com/vi/KcEdRs2hGB0/maxresdefault.jpg?sqp=CPDsztgG&rs=AOn4CLD9Im8V0SJnt1_KImUmT2zBhMS_kw",
+          "width": 1280,
+          "height": 720
+        }
+      }
+    ]
+  }
+}

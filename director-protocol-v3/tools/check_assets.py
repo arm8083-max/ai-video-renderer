@@ -48,6 +48,17 @@ def laplacian_variance(img):
     return float(lap.var())
 
 
+def black_sides(img, frac=0.03):
+    """Возвращает стороны, где у кадра чёрная полоса шире frac (вшитые поля источника)."""
+    g = np.asarray(img.convert("L").resize((384, 216), Image.BILINEAR), dtype=np.float32)
+    bw, bh = max(2, round(384 * frac)), max(2, round(216 * frac))
+    out = []
+    for name, band in (("слева", g[:, :bw]), ("справа", g[:, -bw:]), ("сверху", g[:bh, :]), ("снизу", g[-bh:, :])):
+        if band.mean() < 14 and band.std() < 6:
+            out.append(name)
+    return out
+
+
 def dhash(img, size=8):
     g = img.convert("L").resize((size + 1, size), Image.LANCZOS)
     a = np.asarray(g, dtype=np.int16)
@@ -112,6 +123,7 @@ def measure(path):
         if not info:
             return None
         img = mid_frame(path, info["duration"])
+        info["black_sides"] = black_sides(img) if img else []
         info.update({"kind": "video",
                      "sharpness": round(laplacian_variance(img), 1) if img else 0.0,
                      "phash": dhash(img) if img else ""})
@@ -137,6 +149,8 @@ def problems(a, ext, meme=False):
             p.append(f"низкий битрейт {a['bitrate_mbps']} Мбит/с < {min_br}")
         if a["sharpness"] < VID_MIN_SHARPNESS:
             p.append(f"мыло, резкость {a['sharpness']} < {VID_MIN_SHARPNESS}")
+        if a.get("black_sides"):
+            p.append(f"вшитые чёрные поля {', '.join(a['black_sides'])}: обрежь (ffmpeg cropdetect) и приведи к 16:9")
         if abs(a.get("fps", 30) - 30) > 0.05:
             p.append(f"fps {a['fps']}, нужен постоянный 30 (перекодируй в CFR)")
     return p

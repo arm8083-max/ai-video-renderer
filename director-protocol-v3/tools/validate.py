@@ -36,7 +36,8 @@ CFG = dict(
     MOTION_MAX_SHARE=0.15, MOTION_TYPES_MAX_REQUIRED=10,
     TRANSITION_TYPES_MIN=8, TRANSITION_TYPES_MIN_LONG=10, LONG_SEC=1500,
     SHOT_TYPES_MIN=12, SHOT_TYPES_MIN_SHORT=8,
-    BEATS_MIN=4, BEAT_MAX_GAP=3.0,
+    BEATS_MIN=6, BEAT_MAX_GAP=2.5,
+    FRAME_FILL_MIN=0.60, FRAME_FILL_FLOOR=0.40, TEXT_PX_MIN=26, BREATHING_MAX_SHARE=0.06,
     FINGERPRINT_SAME_NEIGHBOR=3, FINGERPRINT_SAME_ANY=5,
     SCENE_CODE_JACCARD_MAX=0.60, STRUCT_JACCARD_MAX=0.70,
     OVERLAY_TIME_MIN=0.70, OVERLAY_OPS_MIN=14, OVERLAY_OP_MAX_SHARE=0.15, OVERLAY_COMBO_WINDOW=8, OVERLAY_FP_SAME_MAX=2,
@@ -148,6 +149,26 @@ def import_problems(text):
     return out
 
 
+FORBIDDEN_CODE = [
+    (r"@keyframes", "CSS @keyframes"), (r"\banimation\s*:", "CSS animation"), (r"\btransition\s*:", "CSS transition"),
+    (r"framer-motion", "framer-motion"), (r"\bsetTimeout\b", "setTimeout"), (r"requestAnimationFrame", "requestAnimationFrame"),
+    (r"Date\.now", "Date.now"), (r"Math\.random", "Math.random без seed (используй random из remotion)"),
+    (r"\banimate-[a-z]", "класс Tailwind animate-*"), (r"\btransition-[a-z]", "класс Tailwind transition-*"),
+]
+
+
+def code_problems(text):
+    raw = re.sub(r"/\*.*?\*/", " ", text, flags=re.S)
+    raw = re.sub(r"//[^\n]*", " ", raw)
+    out = []
+    for pat, name in FORBIDDEN_CODE:
+        if re.search(pat, raw):
+            out.append(f"запрещено {name}: рендер покадровый, всё анимируется от useCurrentFrame (docs/08)")
+    if "useCurrentFrame" not in raw:
+        out.append("нет useCurrentFrame: без него сцена статична")
+    return out
+
+
 def shingles(tokens, n=4):
     return {tuple(tokens[i:i + n]) for i in range(max(0, len(tokens) - n + 1))}
 
@@ -250,6 +271,30 @@ def main():
     if sum(1 for s in vids if s["start"] < C["HOOK_SEC"]) < C["HOOK_VIDEOS_MIN"]:
         bad(f"в первые {C['HOOK_SEC']:.0f} с меньше {C['HOOK_VIDEOS_MIN']} видеофрагментов")
 
+    # ---------- 4а. заполнение кадра и читаемость ----------
+    for s in shots:
+        if s.get("base") not in ("video", "still", "screen"):
+            continue
+        ff = s.get("frame_fill")
+        if not isinstance(ff, (int, float)):
+            bad(f"{s['id']}: укажи frame_fill (какую долю кадра занимает главный материал, 0–1)")
+            continue
+        if ff < C["FRAME_FILL_FLOOR"]:
+            bad(f"{s['id']}: материал занимает {ff:.0%} кадра, меньше {C['FRAME_FILL_FLOOR']:.0%} нельзя: покажи крупнее")
+        elif ff < C["FRAME_FILL_MIN"]:
+            ov_ = s.get("overlay") or {}
+            if len(ov_.get("ops", [])) < 2 or len(str(s.get("space_use", "")).strip()) < 20:
+                bad(f"{s['id']}: материал занимает {ff:.0%} кадра. Пустое место должно быть обосновано: укажи space_use "
+                    f"(что именно заполняет остальное) и сделай оверлей из 2–3 операций, иначе покажи материал крупнее")
+        if s.get("base") == "screen":
+            tp = s.get("text_px")
+            if not isinstance(tp, (int, float)) or tp < C["TEXT_PX_MIN"]:
+                bad(f"{s['id']}: текст документа или скриншота нечитаем (text_px={tp}), нужно от {C['TEXT_PX_MIN']} px на экране: "
+                    f"обрежь до нужного абзаца и увеличь")
+    n_breath = sum(1 for s in shots if s.get("breathing"))
+    if n_breath > C["BREATHING_MAX_SHARE"] * len(shots):
+        bad(f"пауз breathing {n_breath}, допустимо не более {C['BREATHING_MAX_SHARE']:.0%} шотов")
+
     # ---------- 4б. оверлеи: инфографика поверх видео и фото ----------
     media = [s for s in shots if s.get("base") in ("video", "still", "screen")]
     ovs = [(s, s["overlay"]) for s in media if s.get("overlay")]
@@ -297,6 +342,20 @@ def main():
             if same > C["OVERLAY_FP_SAME_MAX"]:
                 bad(f"оверлеи {o1.get('id')} и {o2.get('id')} совпадают по {same} из 5 полей fingerprint (шаблон)")
                 break
+
+    # ---------- 4в. видео действительно вставляется в проект ----------
+    if any(s.get("base") == "video" for s in shots):
+        found = False
+        for dp, _, fns in os.walk(os.path.join(args.root, "src")):
+            for fn in fns:
+                if fn.endswith((".tsx", ".ts", ".jsx", ".js")):
+                    try:
+                        if "OffthreadVideo" in open(os.path.join(dp, fn), encoding="utf-8").read():
+                            found = True
+                    except OSError:
+                        pass
+        if not found:
+            bad("в проекте (src) нет ни одного OffthreadVideo, а в раскадровке есть видео: видеофрагменты не вставляются")
 
     # ---------- 5. слайд-шоу и цепочки одинакового ----------
     still_like = [1 if s.get("base") in ("still", "screen") else 0 for s in shots]
@@ -438,9 +497,26 @@ def main():
         if len(str(sc.get("explains", "")).strip()) < 15:
             bad(f"сцена {sc['id']}: заполни explains («после сцены зритель поймёт…»)")
         beats = sc.get("beats", [])
-        if len(beats) < max(C["BEATS_MIN"], int(d // 3)):
-            bad(f"сцена {sc['id']}: {len(beats)} битов, нужно не менее {max(C['BEATS_MIN'], int(d // 3))} "
-                f"(одна фраза, одно изменение на экране)")
+        need_b = max(C["BEATS_MIN"], int(d // 2))
+        if len(beats) < need_b:
+            bad(f"сцена {sc['id']}: {len(beats)} битов, нужно не менее {need_b} (каждые 2 секунды что-то осмысленно меняется на экране)")
+        els = sc.get("elements", [])
+        ids_ = [e.get("id") for e in els]
+        if len(els) < need_b or len(set(ids_)) != len(ids_):
+            bad(f"сцена {sc['id']}: elements: нужно не менее {need_b} элементов с уникальными id")
+        for e in els:
+            if len(str(e.get("means", "")).strip()) < 12:
+                bad(f"сцена {sc['id']}: у элемента «{e.get('id')}» нет means (что он означает в смысле сцены, от 12 символов)")
+                break
+        used_ = {b.get("element") for b in beats}
+        for e in ids_:
+            if e not in used_:
+                bad(f"сцена {sc['id']}: элемент «{e}» есть, но не используется ни в одном бите (лишнее убери)")
+                break
+        for b in beats:
+            if b.get("element") not in ids_:
+                bad(f"сцена {sc['id']}: бит ссылается на неизвестный элемент «{b.get('element')}»")
+                break
         ts = sorted(b["t"] for b in beats) if beats else []
         for b in beats:
             if not isinstance(b.get("word_idx"), int) or not b.get("element") or not b.get("action"):
@@ -516,7 +592,7 @@ def main():
             bad(f"{kind} {uid}: файл не найден ({f})")
             continue
         src_text = open(p, encoding="utf-8").read()
-        for pr in import_problems(src_text):
+        for pr in import_problems(src_text) + code_problems(src_text):
             bad(f"{kind} {uid}: {pr}")
         sh[(kind, uid)] = shingles(code_tokens(src_text))
         st[(kind, uid)] = shingles(struct_tokens(src_text), 8)

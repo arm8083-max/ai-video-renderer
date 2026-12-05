@@ -17,9 +17,10 @@ const SceneCamera:React.FC<{durationFrames:number;sceneIndex:number;children:Rea
   const y0=Math.sin(angle)*travel*.28;
   const x1=-Math.cos(angle)*travel*.58;
   const y1=-Math.sin(angle)*travel*.38;
-  const x=x0+(x1-x0)*p;
-  const y=y0+(y1-y0)*p;
-  const zoom=1.035+(sceneIndex%3)*.008+.035*p;
+  const trackingPhase=(frame/Math.max(1,durationFrames))*Math.PI*4+sceneIndex*.73;
+  const x=x0+(x1-x0)*p+Math.sin(trackingPhase)*11;
+  const y=y0+(y1-y0)*p+Math.cos(trackingPhase*.83)*8;
+  const zoom=1.035+(sceneIndex%3)*.008+.035*p+Math.sin(trackingPhase*.61)*.0035;
   const turn=((sceneIndex%2===0?1:-1)*.16)*(2*p-1);
   return <AbsoluteFill style={{overflow:"hidden"}}>
     <AbsoluteFill style={{transform:`translate3d(${x}px,${y}px,0) scale(${zoom}) rotate(${turn}deg)`,transformOrigin:"50% 50%"}}>

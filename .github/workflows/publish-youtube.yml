@@ -48,7 +48,17 @@ jobs:
           title="$(jq -r '.title' "films/${{ inputs.film }}/packaging/youtube-metadata.json")"
           test -n "${video}"
           test -n "${title}"
-          mv "${video}" "delivery/${title}.mp4"
+          normalized="delivery/.normalized-master.mp4"
+          ffmpeg -hide_banner -loglevel warning -y \
+            -i "${video}" \
+            -map 0:v:0 -map 0:a:0 \
+            -c:v copy \
+            -af "loudnorm=I=-14:LRA=7:TP=-1.5" \
+            -c:a aac -b:a 256k \
+            -movflags +faststart \
+            "${normalized}"
+          rm -f "${video}"
+          mv "${normalized}" "delivery/${title}.mp4"
 
       - name: Verify final master
         run: |

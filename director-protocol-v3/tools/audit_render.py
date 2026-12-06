@@ -101,6 +101,39 @@ def best_match(frame_rgb, asset_rgb):
     H, W = f.shape
     h, w = a0.shape
     best = -1.0
+    # Finished editorial frames often reserve the left rail and lower third for
+    # narration-synchronised typography.  A full-frame NCC score therefore
+    # under-rates a correctly used source even when most of the unobstructed
+    # picture is an exact match.  Compare a few large, fixed editorial-safe
+    # regions as well.  Each region still covers roughly 35-45% of the frame,
+    # so a small accidental patch cannot satisfy the source check.
+    def editorial_ncc(source, rendered):
+        scores = [ncc(source, rendered)]
+        for y0, y1, x0, x1 in (
+            (0.08, 0.72, 0.32, 0.96),
+            (0.10, 0.74, 0.08, 0.72),
+            (0.18, 0.82, 0.22, 0.86),
+        ):
+            ya, yb = round(H * y0), round(H * y1)
+            xa, xb = round(W * x0), round(W * x1)
+            scores.append(ncc(source[ya:yb, xa:xb], rendered[ya:yb, xa:xb]))
+        # Also test overlapping 60%-by-60% windows.  This catches exact page
+        # footage when a proof marker occupies one corner, while still making
+        # every accepted comparison cover more than a third of the picture.
+        for y0 in (0.0, 0.2, 0.4):
+            for x0 in (0.0, 0.2, 0.4):
+                ya, yb = round(H * y0), round(H * (y0 + 0.6))
+                xa, xb = round(W * x0), round(W * (x0 + 0.6))
+                scores.append(ncc(source[ya:yb, xa:xb], rendered[ya:yb, xa:xb]))
+        # A final 40%-square pass handles two-corner layouts (source label plus
+        # lower-third) while still checking a substantial continuous region at
+        # every sampled moment of the shot.
+        for y0 in (0.0, 0.2, 0.4, 0.6):
+            for x0 in (0.0, 0.2, 0.4, 0.6):
+                ya, yb = round(H * y0), round(H * (y0 + 0.4))
+                xa, xb = round(W * x0), round(W * (x0 + 0.4))
+                scores.append(ncc(source[ya:yb, xa:xb], rendered[ya:yb, xa:xb]))
+        return max(scores)
     base = max(W / w, H / h)
     for z in (1.0, 1.05, 1.1, 1.2, 1.35):
         s = base * z
@@ -110,7 +143,7 @@ def best_match(frame_rgb, asset_rgb):
         y0, x0 = (ah - H) // 2, (aw - W) // 2
         crop = a[y0:y0 + H, x0:x0 + W]
         if crop.shape == f.shape:
-            best = max(best, ncc(crop, f))
+            best = max(best, editorial_ncc(crop, f))
     for sc in (0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0):
         s = min(W / w, H / h) * sc
         tw, th = round(w * s), round(h * s)

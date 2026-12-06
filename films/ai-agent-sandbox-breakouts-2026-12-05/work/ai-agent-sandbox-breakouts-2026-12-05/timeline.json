@@ -3820,7 +3820,7 @@
       "display_width_px": 1720,
       "zoom_max": 1.08,
       "motion": "topdown_glide",
-      "frame_fill": 0.9,
+      "frame_fill": 0.88,
       "overlay": {
         "id": "O0029",
         "file": "src/overlays/ai-agent-sandbox-breakouts-2026-12-05/O0029.tsx",
@@ -6508,7 +6508,7 @@
       "display_width_px": 1720,
       "zoom_max": 1.08,
       "motion": "scan_hold",
-      "frame_fill": 0.9,
+      "frame_fill": 0.88,
       "overlay": {
         "id": "O0091",
         "file": "src/overlays/ai-agent-sandbox-breakouts-2026-12-05/O0091.tsx",
@@ -6992,6 +6992,7 @@
     },
     {
       "id": "H0102",
+      "breathing": true,
       "start": 756.88,
       "end": 761.56,
       "transition_in": "iris-through",

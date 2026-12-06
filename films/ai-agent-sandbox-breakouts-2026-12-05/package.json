@@ -1,0 +1,23 @@
+{
+  "name": "ai-agent-sandbox-breakouts-2026-12-05",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "still": "remotion still",
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "playwright": "^1.58.2",
+    "typescript": "5.9.3"
+  }
+}

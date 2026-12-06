@@ -35,6 +35,7 @@ jobs:
       matrix: ${{ steps.plan.outputs.matrix }}
       composition: ${{ steps.plan.outputs.composition }}
       audio_file: ${{ steps.plan.outputs.audio_file }}
+      entry: ${{ steps.plan.outputs.entry }}
     steps:
       - uses: actions/checkout@v5
 
@@ -55,6 +56,7 @@ jobs:
           total_frames="$(jq -r '.expected_frames' "${config}")"
           composition="$(jq -r '.composition' "${config}")"
           audio_file="$(jq -r '.audio_file' "${config}")"
+          entry="$(jq -r '.entry // "src/index.ts"' "${config}")"
 
           python3 - "${total_frames}" "${SHARDS}" <<'PY'
           import json
@@ -79,6 +81,7 @@ jobs:
 
           echo "composition=${composition}" >> "${GITHUB_OUTPUT}"
           echo "audio_file=${audio_file}" >> "${GITHUB_OUTPUT}"
+          echo "entry=${entry}" >> "${GITHUB_OUTPUT}"
 
   render:
     name: Render part ${{ matrix.part }}
@@ -105,17 +108,24 @@ jobs:
         working-directory: films/${{ inputs.film }}
         run: npm ci --no-audit --no-fund
 
+      - name: Stage validated assets for Remotion
+        working-directory: films/${{ inputs.film }}
+        run: |
+          rm -rf public/assets
+          cp -R assets public/assets
+
       - name: Render frame range
         working-directory: films/${{ inputs.film }}
         env:
           COMPOSITION: ${{ needs.plan.outputs.composition }}
+          ENTRY: ${{ needs.plan.outputs.entry }}
           PART: ${{ matrix.part }}
           START_FRAME: ${{ matrix.start }}
           END_FRAME: ${{ matrix.end }}
         run: |
           mkdir -p out
           npx remotion render \
-            src/index.ts \
+            "${ENTRY}" \
             "${COMPOSITION}" \
             "out/part-${PART}.mp4" \
             --frames="${START_FRAME}-${END_FRAME}" \

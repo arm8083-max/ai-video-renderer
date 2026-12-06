@@ -1,0 +1,6 @@
+{
+  "composition": "AI-Agent-Sandbox-Breakouts",
+  "entry": "src/index.tsx",
+  "expected_frames": 27088,
+  "audio_file": "final-mix.m4a"
+}

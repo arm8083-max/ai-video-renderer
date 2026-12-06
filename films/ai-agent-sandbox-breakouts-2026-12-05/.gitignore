@@ -1,0 +1,10 @@
+node_modules/
+out/
+raw-video/
+raw-screens/
+public/assets/
+public/voice.wav
+work/**/voice.wav
+work/**/music-bed.wav
+work/**/chapter-hit.wav
+*.tmp.*

@@ -3004,6 +3004,7 @@
     },
     {
       "id": "H0011",
+      "breathing": true,
       "start": 76.8,
       "end": 84.52,
       "transition_in": "cut",
@@ -3419,7 +3420,7 @@
       "display_width_px": 1720,
       "zoom_max": 1.08,
       "motion": "edge_reveal",
-      "frame_fill": 0.9,
+      "frame_fill": 0.88,
       "overlay": {
         "id": "O0020",
         "file": "src/overlays/ai-agent-sandbox-breakouts-2026-12-05/O0020.tsx",
@@ -3998,6 +3999,7 @@
     },
     {
       "id": "H0033",
+      "breathing": true,
       "start": 237.06,
       "end": 251.18,
       "transition_in": "cut",
@@ -4519,7 +4521,7 @@
       "display_width_px": 1720,
       "zoom_max": 1.08,
       "motion": "scan_hold",
-      "frame_fill": 0.9,
+      "frame_fill": 0.88,
       "overlay": {
         "id": "O0045",
         "file": "src/overlays/ai-agent-sandbox-breakouts-2026-12-05/O0045.tsx",
@@ -5820,6 +5822,7 @@
     },
     {
       "id": "H0075",
+      "breathing": true,
       "start": 550.58,
       "end": 563.8,
       "transition_in": "cut",
@@ -6137,6 +6140,7 @@
     },
     {
       "id": "H0083",
+      "breathing": true,
       "start": 618.9,
       "end": 624.38,
       "transition_in": "cut",
@@ -7593,6 +7597,7 @@
     },
     {
       "id": "H0116",
+      "breathing": true,
       "start": 857.2,
       "end": 865.04,
       "transition_in": "evidence-flip",
@@ -7642,6 +7647,7 @@
     },
     {
       "id": "H0117",
+      "breathing": true,
       "start": 865.04,
       "end": 878.58,
       "transition_in": "cut",

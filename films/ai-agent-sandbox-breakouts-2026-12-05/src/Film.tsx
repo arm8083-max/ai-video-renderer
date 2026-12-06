@@ -45,8 +45,8 @@ const phraseFor = (start: number, end: number) => W.filter((w) => w.start >= sta
 const LivePhrase: React.FC<{start: number; end: number; dark?: boolean; align?: 'left'|'right'}> = ({start, end, dark = true, align = 'left'}) => {
   const frame = useCurrentFrame();
   const t = start + frame / 30;
-  const phrase = phraseFor(start, end).slice(0, 15);
-  return <div style={{position: 'absolute', left: align === 'left' ? 84 : 860, right: align === 'left' ? 520 : 84, bottom: 96, display: 'flex', flexWrap: 'wrap', justifyContent: align === 'right' ? 'flex-end' : 'flex-start', gap: '0 17px', fontFamily: onest, fontWeight: 800, fontSize: 54, lineHeight: 1.02, letterSpacing: -1.7, color: dark ? C.paper : C.ink, textAlign: align}}>
+  const phrase = phraseFor(start, end).slice(0, 12);
+  return <div style={{position: 'absolute', left: align === 'left' ? 84 : 930, right: align === 'left' ? 600 : 84, bottom: 96, display: 'flex', flexWrap: 'wrap', justifyContent: align === 'right' ? 'flex-end' : 'flex-start', gap: '0 15px', fontFamily: onest, fontWeight: 800, fontSize: 48, lineHeight: 1.02, letterSpacing: -1.4, color: dark ? C.paper : C.ink, textAlign: align}}>
     {phrase.map((w) => {
       const on = interpolate(t, [w.start - .05, w.start + .16], [0, 1], {...clamp, easing: ease});
       const active = t >= w.start && t <= w.end + .14;
@@ -94,7 +94,7 @@ const MediaShot: React.FC<{shot: any; index: number}> = ({shot, index}) => {
     <div style={{position:'absolute',inset:0,transform,opacity:.38+enter*.62}}>
       {shot.base === 'video' ? <OffthreadVideo muted src={staticFile(path)} style={{width:'100%',height:'100%',objectFit:'cover'}}/> : <Img src={staticFile(path)} style={{width:'100%',height:'100%',objectFit:'cover'}}/>}
     </div>
-    <div style={{position:'absolute',left:0,top:0,bottom:0,width:index%3===0?820:520,background:index%3===1?'rgba(23,21,26,.36)':'rgba(23,21,26,.72)'}}/>
+    <div style={{position:'absolute',left:0,top:0,bottom:0,width:index%3===0?620:430,background:index%3===1?'rgba(23,21,26,.12)':'rgba(23,21,26,.24)'}}/>
     <EvidenceMarks index={index} duration={duration}/>
     <LivePhrase start={shot.start} end={shot.end} align={index%5===1?'right':'left'}/>
     <FrameChrome time={shot.start + frame/fps} source={sourceName(asset.path)}/>
@@ -110,6 +110,7 @@ const ExplainerShot: React.FC<{shot: any; sceneIndex: number}> = ({shot, sceneIn
   const mode = sceneIndex % 6;
   const label = ['GOAL','TOOLS','WALL','OUTSIDE','EVIDENCE','HUMAN STOP'][sceneIndex%6];
   return <AbsoluteFill style={{background:sceneIndex%2?C.paper:C.ink,color:sceneIndex%2?C.ink:C.paper,overflow:'hidden'}}>
+    <div style={{position:'absolute',left:-260+p*2380,top:120,width:360,height:720,background:sceneIndex%2?'rgba(41,39,90,.08)':'rgba(241,237,229,.06)',transform:`skewX(-11deg)`}}/>
     {mode===0 && <svg width="1920" height="1080"><rect x="160" y="170" width={460+p*170} height="610" rx="34" fill="none" stroke={C.rose} strokeWidth="9"/><rect x={760+p*150} y="240" width="420" height="450" rx="28" fill={C.indigo}/><circle cx={1260+p*290} cy="470" r={72+p*36} fill={C.gold}/><path d={`M620 470 C ${720+p*220} 310, ${900+p*270} 650, ${1260+p*290} 470`} fill="none" stroke={C.rose} strokeWidth="12"/></svg>}
     {mode===1 && <div style={{position:'absolute',inset:0,display:'flex',alignItems:'center',justifyContent:'center',perspective:1200}}><div style={{width:520,height:700,background:C.indigo,transform:`rotateY(${-18+p*70}deg) translateX(${p*180}px)`,transformOrigin:'right',border:`10px solid ${C.rose}`}}/><div style={{width:460,height:460,borderRadius:'50%',background:C.gold,transform:`translateX(${(p-.5)*420}px) scale(${.7+p*.45})`}}/></div>}
     {mode===2 && <svg width="1920" height="1080">{[0,1,2,3,4].map((q)=><g key={q} transform={`translate(${150+q*330},${280+Math.sin(frame/20+q)*44})`}><rect width="250" height="250" rx="30" fill={q===Math.floor(p*5)?C.rose:C.indigo} opacity={q<=p*5?1:.32}/><text x="125" y="143" textAnchor="middle" fill={C.paper} fontFamily={mono} fontSize="34">{q===0?'TASK':q===1?'SCAN':q===2?'DOOR':q===3?'REAL': 'TRACE'}</text></g>)}</svg>}
